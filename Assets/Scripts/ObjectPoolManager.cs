@@ -3,10 +3,9 @@ using UnityEngine;
 
 public class ObjectPoolManager : MonoBehaviour
 {
-    private static Dictionary<int, PooledObjectInfo> ObjectPools = new();
-    private static Dictionary<GameObject, int> PoolIdsByObject = new();
+    private static Dictionary<EntityId, PooledObjectInfo> ObjectPools = new();
+    private static Dictionary<GameObject, EntityId> PoolIdsByObject = new();
 
-    // Contenedor raíz para no ensuciar la jerarquía de la escena
     private static Transform poolParentTransform;
 
     private static void EnsureParentExists()
@@ -18,7 +17,7 @@ public class ObjectPoolManager : MonoBehaviour
         }
     }
 
-    private static PooledObjectInfo GetOrCreatePool(int id)
+    private static PooledObjectInfo GetOrCreatePool(EntityId id)
     {
         if (!ObjectPools.TryGetValue(id, out PooledObjectInfo pool))
         {
@@ -33,7 +32,7 @@ public class ObjectPoolManager : MonoBehaviour
     {
         if (objectToSpawn == null) return null;
 
-        int id = objectToSpawn.GetInstanceID();
+        EntityId id = objectToSpawn.GetEntityId();
         PooledObjectInfo pool = GetOrCreatePool(id);
 
         GameObject spawnableObject = null;
@@ -70,7 +69,7 @@ public class ObjectPoolManager : MonoBehaviour
     {
         if (obj == null) return;
 
-        if (!PoolIdsByObject.TryGetValue(obj, out int id) || !ObjectPools.TryGetValue(id, out PooledObjectInfo pool))
+        if (!PoolIdsByObject.TryGetValue(obj, out EntityId id) || !ObjectPools.TryGetValue(id, out PooledObjectInfo pool))
         {
             Debug.LogWarning("Quiere liberar un objeto no pooleado: " + obj.name);
             Object.Destroy(obj);
@@ -87,7 +86,7 @@ public class ObjectPoolManager : MonoBehaviour
     {
         if (objectToSpawn == null || count <= 0) return;
 
-        int id = objectToSpawn.GetInstanceID();
+        EntityId id = objectToSpawn.GetEntityId();
         PooledObjectInfo pool = GetOrCreatePool(id);
 
         EnsureParentExists();
@@ -112,11 +111,11 @@ public class ObjectPoolManager : MonoBehaviour
 
 public class PooledObjectInfo
 {
-    public int Id { get; }
+    public EntityId Id { get; }
     public Queue<GameObject> InactiveObjects { get; } = new();
     internal HashSet<GameObject> InactiveSet { get; } = new();
 
-    public PooledObjectInfo(int id)
+    public PooledObjectInfo(EntityId id)
     {
         Id = id;
     }
