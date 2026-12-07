@@ -25,7 +25,7 @@ public class MapTile : MonoBehaviour
     private void Awake()
     {
         offset = Vector3.Distance(transform.position, tail.position);
-        offsetVect = new Vector3(offset, 0, 0);
+        offsetVect = new Vector3(0, 0, 0);
     }
     public void SetUp(Transform followTransform)
     {

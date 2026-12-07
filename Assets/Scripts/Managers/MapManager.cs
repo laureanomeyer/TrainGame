@@ -19,7 +19,8 @@ public class MapManager : MonoBehaviour
     [SerializeField] private float arrivalDelayAfterRunEnd = 0.5f;
 
     [Header("Runtime")]
-    [SerializeField] private Transform endLocation;
+    [SerializeField] private Vector3 endLocation;
+    private Vector3 fixedEndLoc;
     [SerializeField] private Transform startLocation;
     [SerializeField] private List<MapTile> tilesMap;
     [SerializeField] private MapTile head;
@@ -54,7 +55,8 @@ public class MapManager : MonoBehaviour
     {
         this.startLocation = startLocation;
 
-        endLocation = RunManager.Instance.TrainTail;
+        endLocation = RunManager.Instance.TrainTail.position;
+        fixedEndLoc = new Vector3(endLocation.x, 0f, endLocation.z);
 
         var sessionConfigRef = ServiceLocator.Get<SessionConfig>();
         int level = sessionConfigRef.CurrentLevel;
@@ -96,7 +98,7 @@ public class MapManager : MonoBehaviour
             }
         }
 
-        GameObject.Instantiate(deathWall, new Vector3(endLocation.position.x - tilesMap[0].Offset * 3, endLocation.position.y, endLocation.position.z), Quaternion.Euler(0, 0, 0));
+        GameObject.Instantiate(deathWall, new Vector3(endLocation.x - tilesMap[0].Offset * 3, endLocation.y, endLocation.z), Quaternion.Euler(0, 0, 0));
         initialized = true;
     }
 
@@ -119,7 +121,7 @@ public class MapManager : MonoBehaviour
 
         foreach (MapTile tile in tilesMap)
         {
-            tile.MoveHead(endLocation.position - tilesMap[0].OffsetVect * 4, speed);
+            tile.MoveHead(fixedEndLoc - tilesMap[0].OffsetVect * 4, speed);
             tile.Move();
         }
     }
@@ -127,7 +129,7 @@ public class MapManager : MonoBehaviour
     void RecycleTile()
     {
         if (tilesMap.Count == 0) return;
-        if (head.Tail.position.x > endLocation.position.x - tilesMap[0].Offset * 3) return;
+        if (head.Tail.position.x > endLocation.x - tilesMap[0].Offset * 3) return;
 
         MapTile old = head;
         tilesMap.RemoveAt(0);
@@ -202,7 +204,7 @@ public class MapManager : MonoBehaviour
     private float LocomotiveX =>
         RunManager.Instance.LocomotiveBrain != null
             ? RunManager.Instance.LocomotiveBrain.transform.position.x
-            : endLocation.position.x;
+            : endLocation.x;
 
     private void TryScheduleEndTile()
     {
