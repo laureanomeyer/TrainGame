@@ -8,10 +8,10 @@ public class ReorderManager : MonoBehaviour
     [SerializeField] private float sellRefundFraction = 0.5f;
 
     [Header("Option descriptions")]
-    [SerializeField] private string moveDescription = "Change wagon order";
-    [SerializeField] private string maxLevelDescription = "Max level";
+    [SerializeField] private string moveDescription = "Change wagon order.";
+    [SerializeField] private string maxLevelDescription = "Max. level";
     [Tooltip("Texto de la mejora del vagón de oro. {0} = bonus de oro del próximo nivel.")]
-    [SerializeField] private string goldUpgradeFormat = "+{0} gold multiplier";
+    [SerializeField] private string goldUpgradeFormat = "+{0} gold capacity.";
 
     [Header("Mouse")]
     [SerializeField] private bool rightClickCancels = true;
