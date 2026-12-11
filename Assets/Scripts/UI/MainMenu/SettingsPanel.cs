@@ -1,15 +1,16 @@
+
 using UnityEngine;
 using UnityEngine.InputSystem;
 using UnityEngine.UI;
-using static UnityEngine.Timeline.DirectorControlPlayable;
 
 public class SettingsPanel : MonoBehaviour
 {
     private const string MasterKey = "MasterVolume";
     private const string MusicKey = "MusicVolume";
     private const string SFXKey = "SFXVolume";
+
     private InputAction pauseAction;
-    private bool isOpen = false;
+    private bool isOpen;
 
     [Header("Panel")]
     [SerializeField] private GameObject panel;
@@ -20,6 +21,10 @@ public class SettingsPanel : MonoBehaviour
     [SerializeField] private Slider musicVolumeSlider;
     [SerializeField] private Slider SFXVolumeSlider;
 
+    [Header("Wwise Game Parameters")]
+    [SerializeField] private AK.Wwise.RTPC masterVolumeRTPC;
+    [SerializeField] private AK.Wwise.RTPC musicVolumeRTPC;
+    [SerializeField] private AK.Wwise.RTPC sfxVolumeRTPC;
 
     private void Awake()
     {
@@ -46,9 +51,7 @@ public class SettingsPanel : MonoBehaviour
         panel.SetActive(false);
 
         if (pauseAction != null)
-        {
             pauseAction.performed += Close;
-        }
     }
 
     private void OnDestroy()
@@ -60,9 +63,7 @@ public class SettingsPanel : MonoBehaviour
         SFXVolumeSlider.onValueChanged.RemoveListener(SetSFXVolume);
 
         if (pauseAction != null)
-        {
-            pauseAction.performed += Close;
-        }
+            pauseAction.performed -= Close;
 
         PlayerPrefs.Save();
     }
@@ -79,14 +80,13 @@ public class SettingsPanel : MonoBehaviour
         PlayerPrefs.Save();
         isOpen = false;
     }
+
     public void Close(InputAction.CallbackContext context)
     {
-        if (!isOpen) return;
+        if (!isOpen)
+            return;
 
-        panel.SetActive(false);
-        PlayerPrefs.Save();
-
-        isOpen = false;
+        Close();
     }
 
     private void SetMasterVolume(float volume)
@@ -112,20 +112,15 @@ public class SettingsPanel : MonoBehaviour
 
     private void ApplyMasterVolume(float volume)
     {
-        AudioListener.volume = volume;
+        masterVolumeRTPC.SetGlobalValue(volume * 100f);
     }
-
     private void ApplyMusicVolume(float volume)
     {
-        if (MusicManager.Instance != null)
-            MusicManager.Instance.SetVolume(volume);
+        musicVolumeRTPC.SetGlobalValue(volume * 100f);
     }
 
     private void ApplySFXVolume(float volume)
     {
-        if (AudioManager.Instance != null)
-            AudioManager.Instance.SetSFXVolume(volume);
+        sfxVolumeRTPC.SetGlobalValue(volume * 100f);
     }
-
-
 }

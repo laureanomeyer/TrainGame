@@ -27,9 +27,10 @@ public class MainMenuButtons : MonoBehaviour
 
     private void StartGame()
     {
-        AnalyticsManager.Instance.RegisterUserRunPlay();
 
         GameManager.Instance.StartNewSession();
+        if(!AnalyticsManager.Instance)
+            AnalyticsManager.Instance.RegisterUserRunPlay();
     }
 
     private void Quit()

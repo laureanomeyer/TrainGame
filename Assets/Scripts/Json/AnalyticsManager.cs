@@ -812,7 +812,7 @@ public class AnalyticsManager : MonoBehaviour
         string json = JsonUtility.ToJson(file, true); // true = formato indentado
         File.WriteAllText(GlobalFilePath, json);
 
-        Debug.Log($"[Analytics] Datos globales guardados en: {GlobalFilePath}");
+        //Debug.Log($"[Analytics] Datos globales guardados en: {GlobalFilePath}");
     }
 
     /// <summary>
@@ -836,12 +836,12 @@ public class AnalyticsManager : MonoBehaviour
         }
         catch (System.Exception e)
         {
-            Debug.LogWarning($"[Analytics] Error leyendo JSON global: {e.Message}");
+            //Debug.LogWarning($"[Analytics] Error leyendo JSON global: {e.Message}");
         }
 
         if (file == null || file.Datos == null)
         {
-            Debug.LogWarning("[Analytics] JSON global inválido, se reinicia.");
+            //Debug.LogWarning("[Analytics] JSON global inválido, se reinicia.");
             ClearGlobalData();
             return;
         }
@@ -861,7 +861,7 @@ public class AnalyticsManager : MonoBehaviour
         WagonInLocomotiveDestroy.Clear();
 
         SaveGlobalData();
-        Debug.Log("[Analytics] Datos globales borrados.");
+        //Debug.Log("[Analytics] Datos globales borrados.");
     }
 
     // Pasa los valores de la clase -> archivo
@@ -891,7 +891,7 @@ public class AnalyticsManager : MonoBehaviour
         ListToDictionary(file.Datos.wagonInLocomotiveHit, WagonInLocomotiveHit);
         ListToDictionary(file.Datos.wagonInLocomotiveDestroy, WagonInLocomotiveDestroy);
 
-        Debug.Log($"[Analytics] Datos globales cargados. Derrotas: {PlayerDefeat} | Victorias: {PlayerWin}");
+        //Debug.Log($"[Analytics] Datos globales cargados. Derrotas: {PlayerDefeat} | Victorias: {PlayerWin}");
     }
 
     // =====================================================
@@ -916,7 +916,7 @@ public class AnalyticsManager : MonoBehaviour
 
         if (availableIds.Count == 0)
         {
-            Debug.LogWarning("[Analytics] No quedan nombres de usuario disponibles (1-1000).");
+            //Debug.LogWarning("[Analytics] No quedan nombres de usuario disponibles (1-1000).");
             return null;
         }
 
@@ -935,8 +935,8 @@ public class AnalyticsManager : MonoBehaviour
         CurrentUser = newUser;
 
         SaveUserData();
-        Debug.Log($"[Analytics] Usuario nuevo creado: {newId}");
-        Debug.Log($"[Analytics] Cantidad de usuarios: {users.Count.ToString()}");
+        //Debug.Log($"[Analytics] Usuario nuevo creado: {newId}");
+        //Debug.Log($"[Analytics] Cantidad de usuarios: {users.Count.ToString()}");
 
         return newUser;
     }
@@ -945,7 +945,7 @@ public class AnalyticsManager : MonoBehaviour
     {
         if (CurrentUser == null)
         {
-            Debug.LogWarning("[Analytics] No hay usuario actual. Llamá a CreateNewUser() primero.");
+            //Debug.LogWarning("[Analytics] No hay usuario actual. Llamá a CreateNewUser() primero.");
             return false;
         }
 
@@ -969,7 +969,7 @@ public class AnalyticsManager : MonoBehaviour
         json = AddReadableSpacing(json);
         File.WriteAllText(UserFilePath, json);
 
-        Debug.Log($"[Analytics] Datos de usuarios guardados en: {UserFilePath}");
+        //Debug.Log($"[Analytics] Datos de usuarios guardados en: {UserFilePath}");
     }
 
     /// <summary>
@@ -1030,12 +1030,12 @@ public class AnalyticsManager : MonoBehaviour
         }
         catch (System.Exception e)
         {
-            Debug.LogWarning($"[Analytics] Error leyendo JSON de usuarios: {e.Message}");
+            //Debug.LogWarning($"[Analytics] Error leyendo JSON de usuarios: {e.Message}");
         }
 
         if (file == null || file.Datos == null || file.Datos.users == null)
         {
-            Debug.LogWarning("[Analytics] JSON de usuarios inválido, se reinicia.");
+            //Debug.LogWarning("[Analytics] JSON de usuarios inválido, se reinicia.");
             ClearUserData();
             return;
         }
@@ -1051,7 +1051,7 @@ public class AnalyticsManager : MonoBehaviour
         users.Clear();
         CurrentUser = null;
         SaveUserData();
-        Debug.Log("[Analytics] Datos de usuarios borrados.");
+        //Debug.Log("[Analytics] Datos de usuarios borrados.");
     }
 
     // Pasa la lista de la clase -> archivo
@@ -1100,6 +1100,6 @@ public class AnalyticsManager : MonoBehaviour
         // el usuario actual lo define CreateNewUser() (se llama en Awake).
         CurrentUser = null;
 
-        Debug.Log($"[Analytics] Datos de usuarios cargados. Total usuarios: {users.Count}");
+        //Debug.Log($"[Analytics] Datos de usuarios cargados. Total usuarios: {users.Count}");
     }
 }

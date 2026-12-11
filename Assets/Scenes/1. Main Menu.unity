@@ -171,6 +171,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: AnalyticsManager
       objectReference: {fileID: 0}
+    - target: {fileID: 8740153389391946161, guid: aa1df3d293fe43b4583ea2689021e1da, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -188,6 +192,34 @@ PrefabInstance:
       propertyPath: lastStation
       value: 10
       objectReference: {fileID: 0}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: CurrentState
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: menuState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 48ecb73a23633a94a9496473604172a3, type: 2}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: musicBank.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 5e3c9583a9b21444cb1525aea2be06e9, type: 2}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: shopState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 8df88d891d1deab4ea0431c539535686, type: 2}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: gameplayState.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 5545accf3bf42384488b20219befddb5, type: 2}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: playMusicEvent.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 3195042df5b07294784e9a5d02c56ca0, type: 2}
+    - target: {fileID: 1243435021092891741, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
+      propertyPath: stopMusicEvent.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: f75943ef15e7c8543b29f8cc457889b2, type: 2}
     - target: {fileID: 6852307535096358866, guid: 3c74567860775ef489a6acd6958bc8e2, type: 3}
       propertyPath: m_Name
       value: GameManager
@@ -358,6 +390,76 @@ MonoBehaviour:
   m_OnClick:
     m_PersistentCalls:
       m_Calls: []
+--- !u!1 &577131785
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 577131787}
+  - component: {fileID: 577131789}
+  - component: {fileID: 577131788}
+  m_Layer: 0
+  m_Name: WwiseGlobal
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &577131787
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577131785}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &577131788
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577131785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1d1fce464fb04b749a94713e25381d55, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkTerminator
+--- !u!114 &577131789
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 577131785}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 8647a2bdafd81394cacc5b49da5fa265, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkInitializer
+  InitializationSettings: {fileID: 11400000, guid: 527e3e1c79718614eb2a371c9007222a, type: 2}
+  basePath: 
+  language: 
+  defaultPoolSize: 0
+  lowerPoolSize: 0
+  streamingPoolSize: 0
+  memoryCutoffThreshold: 0
+  monitorPoolSize: 0
+  monitorQueuePoolSize: 0
+  callbackManagerBufferSize: 0
+  spatialAudioPoolSize: 0
+  maxSoundPropagationDepth: 0
+  engineLogging: 0
 --- !u!1 &750988940
 GameObject:
   m_ObjectHideFlags: 0
@@ -915,6 +1017,10 @@ PrefabInstance:
       propertyPath: m_AnchorMin.x
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 3835007187426541242, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4938852770150441781, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -995,6 +1101,22 @@ PrefabInstance:
       propertyPath: m_AnchoredPosition.y
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6252031460794276956, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
+      propertyPath: m_IsActive
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6263360369989601145, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
+      propertyPath: sfxVolumeRTPC.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: f7ac433ab9226f04ca33f9093c9fcff5, type: 2}
+    - target: {fileID: 6263360369989601145, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
+      propertyPath: musicVolumeRTPC.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 59c7623829c242548a98fd35b2a9381b, type: 2}
+    - target: {fileID: 6263360369989601145, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
+      propertyPath: masterVolumeRTPC.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 3f8f8c1a4d0b09e4f89fe19f7d731939, type: 2}
     - target: {fileID: 6428233894846050922, guid: 270684308eb34b642ae15d23776e1e25, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -1159,7 +1281,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1367089213
 Transform:
   m_ObjectHideFlags: 0
@@ -1326,9 +1448,12 @@ GameObject:
   - component: {fileID: 1602797062}
   - component: {fileID: 1602797061}
   - component: {fileID: 1602797060}
+  - component: {fileID: 1602797065}
+  - component: {fileID: 1602797064}
+  - component: {fileID: 1602797066}
   m_Layer: 0
   m_Name: MainCam
-  m_TagString: Untagged
+  m_TagString: MainCamera
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -1451,6 +1576,72 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1602797064
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602797059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bd91fc50a5fd63e47983d639d4bb7970, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkAudioListener
+  isDefaultListener: 1
+  bOverrideScalingFactor: 0
+  scalingFactor: -1
+  listenerId: 0
+--- !u!114 &1602797065
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602797059}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b7d2232d5befb524aaea71d55a3a1f42, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: AK.Wwise.Unity.MonoBehaviour::AkGameObj
+  m_listeners:
+    initialListenerList: []
+    useDefaultListeners: 1
+  isEnvironmentAware: 1
+  isStaticObject: 0
+  m_positionOffsetData:
+    KeepMe: 0
+    positionOffset: {x: 0, y: 0, z: 0}
+  scalingFactor: 1
+  m_posOffsetData: {fileID: 0}
+  listenerMask: 1
+--- !u!54 &1602797066
+Rigidbody:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1602797059}
+  serializedVersion: 5
+  m_Mass: 1
+  m_LinearDamping: 0
+  m_AngularDamping: 0.05
+  m_CenterOfMass: {x: 0, y: 0, z: 0}
+  m_InertiaTensor: {x: 1, y: 1, z: 1}
+  m_InertiaRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ImplicitCom: 1
+  m_ImplicitTensor: 1
+  m_UseGravity: 0
+  m_IsKinematic: 1
+  m_Interpolate: 0
+  m_Constraints: 0
+  m_CollisionDetection: 0
 --- !u!1001 &1613067122
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -1459,6 +1650,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 1818629079590544584, guid: ab025b4c570b7864ea25e6bbacf93b46, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 1818629079590544584, guid: ab025b4c570b7864ea25e6bbacf93b46, type: 3}
       propertyPath: sounds.Array.size
       value: 29
@@ -1662,6 +1857,10 @@ PrefabInstance:
     - target: {fileID: 8964365368582775269, guid: ab025b4c570b7864ea25e6bbacf93b46, type: 3}
       propertyPath: m_Name
       value: AudioManager
+      objectReference: {fileID: 0}
+    - target: {fileID: 8964365368582775269, guid: ab025b4c570b7864ea25e6bbacf93b46, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 9157676736166386062, guid: ab025b4c570b7864ea25e6bbacf93b46, type: 3}
       propertyPath: m_LocalPosition.x
@@ -2575,6 +2774,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: MusicManager
       objectReference: {fileID: 0}
+    - target: {fileID: 8094211178567666136, guid: cf244800c5830be4897d89fa09921784, type: 3}
+      propertyPath: m_IsActive
+      value: 0
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -2603,6 +2806,10 @@ PrefabInstance:
     - target: {fileID: 2100400637991302670, guid: 63fc0b6531d6c20489d57562b6b9d4c0, type: 3}
       propertyPath: m_Type
       value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 2165713384856805587, guid: 63fc0b6531d6c20489d57562b6b9d4c0, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 2165713384856805587, guid: 63fc0b6531d6c20489d57562b6b9d4c0, type: 3}
       propertyPath: m_StaticEditorFlags
@@ -2733,6 +2940,18 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 508365092642462769, guid: 1d040a195e37e044da6c3b5f181881ba, type: 3}
+      propertyPath: sfxVolumeRTPC.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: f7ac433ab9226f04ca33f9093c9fcff5, type: 2}
+    - target: {fileID: 508365092642462769, guid: 1d040a195e37e044da6c3b5f181881ba, type: 3}
+      propertyPath: musicVolumeRTPC.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 59c7623829c242548a98fd35b2a9381b, type: 2}
+    - target: {fileID: 508365092642462769, guid: 1d040a195e37e044da6c3b5f181881ba, type: 3}
+      propertyPath: masterVolumeRTPC.WwiseObjectReference
+      value: 
+      objectReference: {fileID: 11400000, guid: 3f8f8c1a4d0b09e4f89fe19f7d731939, type: 2}
     - target: {fileID: 754311454603904265, guid: 1d040a195e37e044da6c3b5f181881ba, type: 3}
       propertyPath: m_AnchorMax.y
       value: 0
@@ -3093,9 +3312,9 @@ RectTransform:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
-  - {fileID: 3153037803965927663}
   - {fileID: 1667279883}
   - {fileID: 1602797063}
+  - {fileID: 3153037803965927663}
   - {fileID: 731667296784706517}
   - {fileID: 838026706}
   - {fileID: 339993419}
@@ -3103,3 +3322,4 @@ SceneRoots:
   - {fileID: 76622725713505585}
   - {fileID: 214703442}
   - {fileID: 1367089213}
+  - {fileID: 577131787}
