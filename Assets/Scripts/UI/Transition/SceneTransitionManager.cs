@@ -70,19 +70,18 @@ public class SceneTransitionManager : MonoBehaviour
     {
         AK.Wwise.Bank nextBank = GetSceneBank(sceneName);
 
-        if (nextBank == null)
+        if (currentSceneBank != null &&
+            nextBank != null &&
+            currentSceneBank.Equals(nextBank))
         {
-            Debug.Log($"No scene-specific bank assigned to {sceneName}");
             return;
         }
 
-        if (currentSceneBank != null && currentSceneBank.Equals(nextBank))
-            return;
+        // Primero cargar el banco nuevo.
+        nextBank?.Load();
 
-        nextBank.Load();
-
-        if (currentSceneBank != null)
-            currentSceneBank.Unload();
+        // Después descargar el anterior.
+        currentSceneBank?.Unload();
 
         currentSceneBank = nextBank;
     }

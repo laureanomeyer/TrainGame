@@ -72,14 +72,6 @@ public class EnemyWeapon : MonoBehaviour
         bullet.Init(dir, damage);
         bool isOnScreen = CameraView.IsInsideCamera(transform.position,Cam);
 
-        PlayAudio(isOnScreen);
-
     }
-
-        private void PlayAudio(bool isOnScreen)
-    {
-        AudioManager.Instance.PlayOnScreen("SFXEnemyShot", isOnScreen);
-    }
-
 
 }

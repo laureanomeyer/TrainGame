@@ -43,8 +43,13 @@ public class Enemy : MonoBehaviour
     [SerializeField] private GameObject buffParticles;
     [SerializeField] private EnemyMovementSO deadMovement, endMovement;
 
-    [Header("sounds")]
-    [SerializeField] private AK.Wwise.Event deathSound;
+    [Header("Sounds")]
+    [SerializeField] public AK.Wwise.Event deathSound;
+    [SerializeField] public AK.Wwise.Event ShotSound;
+
+    
+    
+    [Header("Debugs")]
     public EnemyWeapon Weapon ;
     BoxCollider boxCollider;
     public string TargetWagonName;
