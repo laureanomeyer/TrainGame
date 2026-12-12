@@ -18,6 +18,10 @@ public class AnalyticsManager : MonoBehaviour
     public static AnalyticsManager Instance { get; private set; }
 
     // ----------------- Configuración -----------------
+    [Header("Analytics")]
+    [Tooltip("Si está desmarcado, NO se conecta a Firebase ni se crean ni suben usuarios. Útil para testear y para builds sin servidor.")]
+    [SerializeField] private bool analyticsEnabled = true;
+
     [Header("Firebase")]
     [Tooltip("Dejar vacío si tu base está en us-central1. Si no, pegá la URL completa de Realtime Database.")]
     [SerializeField] private string databaseUrl = "";
@@ -43,6 +47,7 @@ public class AnalyticsManager : MonoBehaviour
     private float timer;
 
     public bool IsFirebaseReady => firebaseReady;
+    public bool IsAnalyticsEnabled => analyticsEnabled;
 
     // =====================================================
     //  CICLO DE VIDA
@@ -59,6 +64,12 @@ public class AnalyticsManager : MonoBehaviour
         Instance = this;
         DontDestroyOnLoad(gameObject);
 
+        if (!analyticsEnabled)
+        {
+            Debug.Log("[Analytics] Desactivado desde el Inspector: no se conecta a Firebase ni se registran datos.");
+            return;
+        }
+
         // El usuario se crea en memoria ya mismo (userId = 0 = "pendiente").
         // Cuando Firebase esté listo se le asigna su ID único y se sube.
         CreateNewUser();
@@ -67,6 +78,8 @@ public class AnalyticsManager : MonoBehaviour
 
     private void Update()
     {
+        if (!analyticsEnabled) return;
+
         timer += Time.unscaledDeltaTime;
 
         if (timer >= autoFlushSeconds)
@@ -125,6 +138,8 @@ public class AnalyticsManager : MonoBehaviour
     /// </summary>
     public UserData CreateNewUser()
     {
+        if (!analyticsEnabled) return null;
+
         CurrentUser = new UserData
         {
             userId = 0,                                // 0 = pendiente de asignar
@@ -141,6 +156,8 @@ public class AnalyticsManager : MonoBehaviour
 
     private bool HasCurrentUser()
     {
+        if (!analyticsEnabled) return false; // desactivado: se ignora todo en silencio
+
         if (CurrentUser == null)
         {
             Debug.LogWarning("[Analytics] No hay usuario actual. Llamá a CreateNewUser() primero.");
@@ -169,7 +186,7 @@ public class AnalyticsManager : MonoBehaviour
     /// </summary>
     public async Task FlushAllAsync()
     {
-        if (!firebaseReady || flushing) return;
+        if (!analyticsEnabled || !firebaseReady || flushing) return;
 
         flushing = true;
 
