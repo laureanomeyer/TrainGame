@@ -9,9 +9,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4292823356123919832}
-  - component: {fileID: 7109623675331961768}
-  - component: {fileID: 1772504938988449446}
-  - component: {fileID: 3931185256239481995}
   m_Layer: 3
   m_Name: GoldBox
   m_TagString: Untagged
@@ -35,63 +32,6 @@ Transform:
   - {fileID: 2754948592579452094}
   m_Father: {fileID: 1432992804342217495}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!65 &7109623675331961768
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1464401652875814331}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 4.517708, y: 1.493452, z: 3.920567}
-  m_Center: {x: -1.7588544, y: 0.80544096, z: 1.2551432}
---- !u!114 &1772504938988449446
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1464401652875814331}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76edf763e9d9e9149bcf26ff7a20795f, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GoldBoxWaypoints
-  indicatorOnScreen: {fileID: 7766441207618870443}
-  indicatorOffScreen: {fileID: 6367674252144375831}
---- !u!114 &3931185256239481995
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1464401652875814331}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 2026a27d7d7cf3e48830d0d693d45945, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::GoldSafeBrain
-  inputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  boxCollider: {fileID: 7333574520402911468}
-  objectT: {fileID: 5535564577036436381}
-  outlineLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  whiteOutlineLayer:
-    serializedVersion: 2
-    m_Bits: 512
-  canInteract: 0
 --- !u!1 &2265940698369708892
 GameObject:
   m_ObjectHideFlags: 0
@@ -1749,11 +1689,6 @@ MeshRenderer:
 --- !u!23 &5504857517688227749 stripped
 MeshRenderer:
   m_CorrespondingSourceObject: {fileID: -2396836292535458201, guid: 0f617dcd310224e43a1bd2f8e78deba6, type: 3}
-  m_PrefabInstance: {fileID: 1358280213353128386}
-  m_PrefabAsset: {fileID: 0}
---- !u!1 &5535564577036436381 stripped
-GameObject:
-  m_CorrespondingSourceObject: {fileID: -2446631010089770401, guid: 0f617dcd310224e43a1bd2f8e78deba6, type: 3}
   m_PrefabInstance: {fileID: 1358280213353128386}
   m_PrefabAsset: {fileID: 0}
 --- !u!23 &7143928434033221300 stripped

@@ -8,7 +8,8 @@ public class GoldenWagonBrain : WagonBrain
     public GoldCollector Collector => collector;
 
     [Header("Gold wagon data")]
-    [SerializeField] private float storageCapacity;
+    [SerializeField, Min(0)] private float storageCapacity;
+    [SerializeField, Min(0)] private float goldLossPerSecond = 0.5f;
     [SerializeField] private TextMeshProUGUI currentGoldUI;
     [SerializeField] private Transform goldBox;
 
@@ -38,7 +39,7 @@ public class GoldenWagonBrain : WagonBrain
     public override void Start()
     {
         base.Start();
-        collector = new GoldCollector(hpController, currentGoldUI, storageCapacity, setGoldCoins);
+        collector = new GoldCollector(hpController, currentGoldUI, storageCapacity, setGoldCoins, goldLossPerSecond);
         ServiceLocator.Register<WagonHP>(hpController);
         EventBus.Subscribe<OnActivateGoldWagon>(ActivateGoldWagon);
     }
@@ -48,6 +49,11 @@ public class GoldenWagonBrain : WagonBrain
         base.OnDestroy();
         EventBus.Unsubscribe<OnActivateGoldWagon>(ActivateGoldWagon);
         collector.ActivateOnDestroy();
+    }
+
+    private void Update()
+    {
+        collector.Tick();
     }
 
     public override void Repair(float repairAmount)
@@ -76,7 +82,6 @@ public class GoldenWagonBrain : WagonBrain
         HandleBackDoor();
         if (hpController.CurrentHp <= 0 && hpController != null)
         {
-            collector.EmptyGold();
             sequenceController.PlayGroup(ParticleGroups.DoorSparks);
         }
     }

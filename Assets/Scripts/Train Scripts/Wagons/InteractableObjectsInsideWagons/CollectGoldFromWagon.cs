@@ -49,7 +49,8 @@ public class CollectGoldFromWagon : MonoBehaviour
         if (playerRef == null) return;
         if (!playerRef.CanInteract) return;
 
-        playerRef.Inventory.GoldAmount += goldBrain.Collector.GiveGold();
+        //Viejo sistema del vagon de oro 
+        //playerRef.Inventory.GoldAmount += goldBrain.Collector.GiveGold();
         EventBus.Publish(new OnHideInteractEvent());
         objectT.layer = LayerMask.NameToLayer("Outline");
     }
@@ -62,12 +63,15 @@ public class CollectGoldFromWagon : MonoBehaviour
 
         playerIn = true;
 
+        //Viejo sistema del vagon de oro 
+        /*
         if (goldBrain.Collector.Gold != 0)
         {
             EventBus.Publish(new OnShowInteractEvent());
             if (objectT != null)
                 objectT.layer = LayerMask.NameToLayer("WhiteOutline");
         }
+        */
     }
 
     private void OnTriggerExit(Collider other)

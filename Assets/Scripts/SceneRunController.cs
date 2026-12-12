@@ -28,7 +28,7 @@ public class SceneRunController : MonoBehaviour
         EventBus.Subscribe<OnRunEndedEvent>(CallRunEndedEvent);
 
         if (cinematicSystem != null)
-            cinematicSystem.OnCinematicFinished += FinishRun;
+            cinematicSystem.OnCinematicFinished += FinishTrail;
 
         ServiceLocator.Register<SceneRunController>(this);
     }
@@ -39,7 +39,7 @@ public class SceneRunController : MonoBehaviour
         EventBus.Unsubscribe<OnRunEndedEvent>(CallRunEndedEvent);
 
         if (cinematicSystem != null)
-            cinematicSystem.OnCinematicFinished -= FinishRun;
+            cinematicSystem.OnCinematicFinished -= FinishTrail;
 
         ServiceLocator.Unregister<SceneRunController>();
     }
@@ -82,10 +82,10 @@ public class SceneRunController : MonoBehaviour
 
     private void CallRunEndedEvent(OnRunEndedEvent runEndedEvent)
     {
-        EndRun(runEndedEvent.Result);
+        EndTrail(runEndedEvent.Result);
     }
 
-    private void EndRun(RunResult result)
+    private void EndTrail(RunResult result)
     {
         if (runFinished) return;
         if (result == RunResult.None) return;
@@ -101,14 +101,14 @@ public class SceneRunController : MonoBehaviour
         if (cinematicSystem == null)
         {
             Debug.LogError("[SceneRunController] CinematicSystem no asignado. Resuelvo sin cinemática.");
-            FinishRun();
+            FinishTrail();
             return;
         }
 
         cinematicSystem.CinematicPlay(result);
     }
 
-    private void FinishRun()
+    private void FinishTrail()
     {
         if (pendingResult == RunResult.Defeat)
         {
@@ -125,6 +125,7 @@ public class SceneRunController : MonoBehaviour
         }
         else
         {
+            EventBus.Publish(new OnTrailEnd());
             GameManager.Instance.GoToStore();
         }
             

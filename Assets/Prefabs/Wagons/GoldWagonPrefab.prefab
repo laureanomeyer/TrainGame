@@ -1000,8 +1000,8 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::GoldenWagonBrain
   currentHp: 0
   canBreak: 0
-  SM: 15
-  RES: 2
+  SM: 1
+  RES: 1
   tail: {fileID: 8663742170297892083}
   wagonBack: {fileID: 4936106062851941100}
   hpImage: {fileID: 0}
@@ -1016,6 +1016,7 @@ MonoBehaviour:
   wagonTopMeshFilter: {fileID: 4922087848568009192}
   wagonType: 0
   storageCapacity: 40
+  goldLossPerSecond: 0.5
   currentGoldUI: {fileID: 2262378321072960923}
   goldBox: {fileID: 6163634403516150076}
   goldCoins:
@@ -6398,7 +6399,6 @@ GameObject:
   m_Component:
   - component: {fileID: 8450276076056107103}
   - component: {fileID: 8710539770654113804}
-  - component: {fileID: 313301532235977477}
   m_Layer: 3
   m_Name: Waypoint
   m_TagString: Untagged
@@ -6447,25 +6447,6 @@ MonoBehaviour:
     margin: 0
     width: 32
     height: 32
---- !u!114 &313301532235977477
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7741565866159520540}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 4c660d981a1dbd44eaa0fdbbbd053c0b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: HUDIndicator::HUDIndicator.IndicatorOnScreen
-  visible: 1
-  renderers: []
-  style:
-    texture: {fileID: 2800000, guid: 5f6910cc566d0b1448f7cc4787cbfa2f, type: 3}
-    color: {r: 1, g: 1, b: 1, a: 1}
-    width: 138
-    height: 170
 --- !u!1 &7775916690420115740
 GameObject:
   m_ObjectHideFlags: 0
@@ -6602,9 +6583,7 @@ GameObject:
   - component: {fileID: 2770435868359303452}
   - component: {fileID: 5490961078345988287}
   - component: {fileID: 6520225226669234781}
-  - component: {fileID: 7731964540471770141}
   - component: {fileID: 2729133191560440141}
-  - component: {fileID: 6843619099168014727}
   m_Layer: 3
   m_Name: Bag
   m_TagString: Untagged
@@ -6687,28 +6666,6 @@ MeshRenderer:
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_AdditionalVertexStreams: {fileID: 0}
---- !u!114 &7731964540471770141
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8865518626607812637}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: a6f328d4f988a724dbd47a8d68573727, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
-  inputActions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
-  goldBrain: {fileID: 2708095789307227240}
-  boxCollider: {fileID: 6843619099168014727}
-  objectT: {fileID: 8865518626607812637}
-  outlineLayer:
-    serializedVersion: 2
-    m_Bits: 8
-  whiteOutlineLayer:
-    serializedVersion: 2
-    m_Bits: 512
 --- !u!114 &2729133191560440141
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6722,29 +6679,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GolodenWagonBoxWaypoints
   indicatorOffScreen: {fileID: 8710539770654113804}
-  indicatorOnScreen: {fileID: 313301532235977477}
   repairIndicator: {fileID: 7895770547712328852}
---- !u!65 &6843619099168014727
-BoxCollider:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 8865518626607812637}
-  m_Material: {fileID: 0}
-  m_IncludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_ExcludeLayers:
-    serializedVersion: 2
-    m_Bits: 0
-  m_LayerOverridePriority: 0
-  m_IsTrigger: 1
-  m_ProvidesContacts: 0
-  m_Enabled: 1
-  serializedVersion: 3
-  m_Size: {x: 0.02965301, y: 0.046236128, z: 0.017368898}
-  m_Center: {x: 0.004826507, y: -0.00060008885, z: 0.002582042}
 --- !u!1001 &2658687056451796049
 PrefabInstance:
   m_ObjectHideFlags: 0
