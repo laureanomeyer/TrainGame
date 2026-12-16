@@ -56,7 +56,7 @@ public class GoldenWagonBrain : WagonBrain
         ChangeBrokenState();
 
         hpController.Repair(repairAmount, Time.deltaTime);
-        sequenceController.StopGroup(ParticleGroups.DoorSparks);
+        //sequenceController.StopGroup(ParticleGroups.DoorSparks);
 
         if (GameManager.Instance.CurrentState == GameState.Tutorial && !firstRepair && hpController.CurrentHp == hpController.MaxHp)
         {
@@ -77,7 +77,7 @@ public class GoldenWagonBrain : WagonBrain
         if (hpController.CurrentHp <= 0 && hpController != null)
         {
             collector.EmptyGold();
-            sequenceController.PlayGroup(ParticleGroups.DoorSparks);
+            //sequenceController.PlayGroup(ParticleGroups.DoorSparks);
         }
     }
 
@@ -86,7 +86,7 @@ public class GoldenWagonBrain : WagonBrain
         if (hpController.IsBroken == true && hpController.CurrentHp > 0)
         {
             hpController.IsBroken = false;
-            sequenceController.StopGroup(ParticleGroups.DoorSparks);
+            //sequenceController.StopGroup(ParticleGroups.DoorSparks);
             EventBus.Publish(new OnGoldenWagonIsRepairedEvent(this));
         }
     }
