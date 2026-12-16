@@ -6,6 +6,11 @@ public class PlayerBrain : MonoBehaviour
     [Header("Mouse Controller")]
     [SerializeField] private LayerMask groundMask;
 
+    [Header("Camera Controller")]
+    [SerializeField] private Transform cameraHelper;
+    [SerializeField, Range(0, 10)] private float maxCameraDistance;
+    [SerializeField, Range(0f, .9f)] private float deadZone;
+
     [Header("Movement")]
     [SerializeField] private float speed = 5f;
     private Rigidbody rb;
@@ -29,6 +34,7 @@ public class PlayerBrain : MonoBehaviour
     private PlayerInteractions playerInteractionsController;
     private PlayerAttackController playerAttackController;
     private InputAction attackAction;
+    private PlayerCameraHelper playerCameraHelper;
 
     private PlayerData playerDataRef;
 
@@ -58,6 +64,7 @@ public class PlayerBrain : MonoBehaviour
         playerMovementController = new PlayerMovementController(rb, faceMouse, transform, speed);
         playerInteractionsController = new PlayerInteractions(this, playerMovementController, faceMouse, interactionUIManager, repairCapacity);
         playerAttackController = new PlayerAttackController(spawnPoint, weaponItem, ServiceLocator.Get<BulletPool>(), this, faceMouse);
+        playerCameraHelper = new PlayerCameraHelper(cameraHelper, maxCameraDistance, this.transform, deadZone);
 
         playerDataRef = ServiceLocator.Get<PlayerData>();
 
@@ -111,6 +118,13 @@ public class PlayerBrain : MonoBehaviour
     private void FixedUpdate()
     {
         if (!isRepairing) playerMovementController.FixedUpdate();
+    }
+
+    private void LateUpdate()
+    {
+        if (!GameManager.Instance.IsInCombat) return;
+
+        playerCameraHelper.Update(Mouse.current.position.ReadValue());
     }
 
     private void OnMove(InputValue value)
