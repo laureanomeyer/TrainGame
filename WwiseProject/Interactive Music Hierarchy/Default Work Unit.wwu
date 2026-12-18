@@ -1,0 +1,582 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{C33E7597-1550-47E7-8F0B-B99214DED212}" SchemaVersion="119">
+	<InteractiveMusic>
+		<WorkUnit Name="Default Work Unit" ID="{C33E7597-1550-47E7-8F0B-B99214DED212}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="9"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<MusicSwitchContainer Name="GameStates" ID="{ED5698D7-E7BC-4258-B2E6-2C429127F499}" ShortID="167826529">
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="OSTBus" ID="{4EB477D0-FA88-4264-B119-3D151F83312A}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+						</Reference>
+						<Reference Name="TransitionRoot">
+							<Custom>
+								<MusicTransition Name="Root" ID="{C31D8775-3E0D-4308-B09B-6900954695C7}">
+									<PropertyList>
+										<Property Name="IsFolder" Type="bool" Value="True"/>
+									</PropertyList>
+									<ChildrenList>
+										<MusicTransition Name="Transition" ID="{755FBC89-D162-4904-8829-3F3DBF6B64E9}">
+											<PropertyList>
+												<Property Name="ExitSourceAt" Type="int16" Value="0"/>
+											</PropertyList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</ChildrenList>
+									<TransitionInfo/>
+								</MusicTransition>
+							</Custom>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<MusicPlaylistContainer Name="GameplayLoop" ID="{0E991256-A14F-4D70-8DCA-5A9390E17388}" ShortID="3256684">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{7BCADE6D-B94B-4244-BAFD-5A9B9C5A27C0}" ShortID="123904644">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{B55F0971-494F-41EE-8CA6-00AFF2C9C362}" ShortID="435683650">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Gameplay" ID="{6BCA5B05-651B-4E7A-8016-A1FD0DFF3CF7}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{BDF9AD71-E41C-4D73-8352-5CAAA5CCC9E4}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{2274C02D-5635-4DC5-A006-2963782F4CC8}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Gameplay" ID="{6BCA5B05-651B-4E7A-8016-A1FD0DFF3CF7}" ShortID="867563036">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="272612.282003711"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="OSTDesert" ID="{471BD157-ECC4-4701-82F0-7DD218EABB15}" ShortID="979661625">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{10D86F89-C410-4B0B-82C6-F2D9923A0D7F}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="OSTDesert" ID="{10E2A970-9D57-43D4-8206-FA58AB95411D}">
+													<Language>SFX</Language>
+													<AudioFile>OSTDesert.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="208264856"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{567C9F04-DA01-48D7-98AC-5A0484CBDAD8}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="OSTDesert" ID="{AF78C412-5BF0-40C1-BCC4-045B7DE186BE}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="96874.9999999999"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="OSTDesert" ID="{10E2A970-9D57-43D4-8206-FA58AB95411D}"/>
+																					<PropertyCurveList>
+																						<PropertyCurve PropertyName="Highpass">
+																							<Curve Name="" ID="{24AE860F-0677-4A1A-BFDD-B4D9CBEF304B}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>96.875</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Lowpass">
+																							<Curve Name="" ID="{B8CC51EB-8ED0-485A-B976-26160D7633CC}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="1"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>96.875</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																						<PropertyCurve PropertyName="Volume">
+																							<Curve Name="" ID="{534DB85C-5719-4DAC-8A81-41D3BDBF4D05}">
+																								<PropertyList>
+																									<Property Name="Flags" Type="int32" Value="3"/>
+																								</PropertyList>
+																								<PointList>
+																									<Point>
+																										<XPos>0</XPos>
+																										<YPos>0</YPos>
+																										<Flags>5</Flags>
+																									</Point>
+																									<Point>
+																										<XPos>96.875</XPos>
+																										<YPos>0</YPos>
+																										<Flags>37</Flags>
+																									</Point>
+																								</PointList>
+																							</Curve>
+																						</PropertyCurve>
+																					</PropertyCurveList>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{494443AD-E454-491A-A1D6-41502E17D35F}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{59E4445C-DF34-4D36-8356-4964AD515F2B}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="96875"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{F7978BC4-04CA-4942-9B94-0536759CC5D1}" ShortID="560303017">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{555774ED-050D-40C0-A456-68B4075CBA63}" ShortID="406847187" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="MainMenuLoop" ID="{83F29B6A-935B-4799-AD39-8D2E210CF76C}" ShortID="680608029">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{1B173706-183B-406D-A9A2-E1BD4F5084F5}" ShortID="807026896">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{C69CB846-D0ED-40AD-A2F7-D41160D94F75}" ShortID="449001216">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Main Menu" ID="{FD844B60-9376-48FD-8B3F-2C034F3BA0CD}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{AB814138-AD6D-4006-B887-E47B79232FCA}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{14D4E548-FBF0-4B3E-BE0B-28286417DA35}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Main Menu" ID="{FD844B60-9376-48FD-8B3F-2C034F3BA0CD}" ShortID="662640217">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="193613.469387755"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<MusicTrack Name="(Loop)OSTSlingerSwagger" ID="{79900BF5-BAD0-4450-AA2B-4432FAAE933A}" ShortID="749558526">
+											<ReferenceList>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+												<Reference Name="TransitionRoot">
+													<Custom>
+														<MusicTransition Name="Root" ID="{70D615CE-8103-4E0A-A8B1-C6DF44EF41A6}">
+															<PropertyList>
+																<Property Name="IsFolder" Type="bool" Value="True"/>
+															</PropertyList>
+															<TransitionInfo/>
+														</MusicTransition>
+													</Custom>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="(Loop)OSTSlingerSwagger" ID="{9DBFDC4B-5F8D-4DFA-95F3-AEBCE452D4CB}">
+													<Language>SFX</Language>
+													<AudioFile>(Loop)OSTSlingerSwagger.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="540957182"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Sequences">
+													<Reference>
+														<Local>
+															<MusicTrackSequence Name="" ID="{3C2E053E-E2C2-4269-AB1F-58DF49660746}">
+																<ObjectLists>
+																	<ObjectList Name="Clips">
+																		<Reference>
+																			<Local>
+																				<MusicClip Name="(Loop)OSTSlingerSwagger" ID="{FF48B9DF-8623-450B-A752-FC097546F536}">
+																					<PropertyList>
+																						<Property Name="EndTrimOffset" Type="Real64" Value="96806.7346938775"/>
+																						<Property Name="FadeInMode" Type="int16" Value="0"/>
+																						<Property Name="FadeOutMode" Type="int16" Value="0"/>
+																					</PropertyList>
+																					<AudioSourceRef Name="(Loop)OSTSlingerSwagger" ID="{9DBFDC4B-5F8D-4DFA-95F3-AEBCE452D4CB}"/>
+																				</MusicClip>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</MusicTrackSequence>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+										</MusicTrack>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{B12D6EEA-8A44-4433-9F50-77A3BE0AFF7E}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{32ECAA56-2298-4105-A29E-31DAECBB95C6}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="96806.7346938775"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{5C219D9A-B872-4B8A-80C6-58F7E8525120}" ShortID="1051882637">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{DD3ED527-0734-429A-A64B-DE17F4C85C3C}" ShortID="497895160" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+						<MusicPlaylistContainer Name="StationLoop" ID="{53C90CFD-1377-4B9F-AB5D-C03D4B463461}" ShortID="414069113">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+								<Reference Name="PlaylistRoot">
+									<Custom>
+										<MusicPlaylistItem Name="" ID="{CABCAE2D-CAE9-4A32-9854-44C0A6745C95}" ShortID="526296962">
+											<ChildrenList>
+												<MusicPlaylistItem Name="" ID="{4975FC37-C619-4F8C-8C71-6CF4EA879A9F}" ShortID="454784987">
+													<PropertyList>
+														<Property Name="LoopCount" Type="int16" Value="0"/>
+														<Property Name="PlaylistItemType" Type="int16" Value="1"/>
+													</PropertyList>
+													<ReferenceList>
+														<Reference Name="Segment">
+															<ObjectRef Name="Station" ID="{FCB83C4A-2A88-48EB-BC64-E4BCF6040663}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+														</Reference>
+													</ReferenceList>
+												</MusicPlaylistItem>
+											</ChildrenList>
+										</MusicPlaylistItem>
+									</Custom>
+								</Reference>
+								<Reference Name="TransitionRoot">
+									<Custom>
+										<MusicTransition Name="Root" ID="{122D368E-19D2-4D99-A3EE-121F05D05DAC}">
+											<PropertyList>
+												<Property Name="IsFolder" Type="bool" Value="True"/>
+											</PropertyList>
+											<ChildrenList>
+												<MusicTransition Name="Transition" ID="{BA668F60-0171-443A-8C05-EDDF863FC466}">
+													<TransitionInfo/>
+												</MusicTransition>
+											</ChildrenList>
+											<TransitionInfo/>
+										</MusicTransition>
+									</Custom>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<MusicSegment Name="Station" ID="{FCB83C4A-2A88-48EB-BC64-E4BCF6040663}" ShortID="44200440">
+									<PropertyList>
+										<Property Name="EndPosition" Type="Real64" Value="140708.359509637"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ObjectLists>
+										<ObjectList Name="Cues">
+											<Reference>
+												<Local>
+													<MusicCue Name="Entry Cue" ID="{AF175219-9C3F-42C5-8025-DFFA8C4BFC67}"/>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<MusicCue Name="Exit Cue" ID="{D670623E-4658-4775-8255-1844A1A06216}">
+														<PropertyList>
+															<Property Name="CueType" Type="int16" Value="1"/>
+															<Property Name="TimeMs" Type="Real64" Value="69677.4376417234"/>
+														</PropertyList>
+													</MusicCue>
+												</Local>
+											</Reference>
+										</ObjectList>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{67B1FA65-D8D3-4AED-A7C5-66A321826C36}" ShortID="222183780">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{E3E8D3DC-75E6-4605-9D7D-F1DF8BB9B87F}" ShortID="541829673" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</MusicSegment>
+							</ChildrenList>
+						</MusicPlaylistContainer>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Arguments">
+							<Reference>
+								<ObjectRef Name="GameStates" ID="{F8B26CFD-D6E8-4E6E-9E96-B37CCC5DFF9C}" WorkUnitID="{0BCE2BB1-0043-45E2-8839-F64609707E1D}"/>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{1FB90056-D4F5-453F-87A3-4303A55205CE}" ShortID="764569669">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="Peak Limiter (Custom)" ID="{238B9B9F-36E4-43B7-80C9-C2F4A8C4FD54}" ShortID="894769103" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+														<PropertyList>
+															<Property Name="Threshold" Type="Real32" Value="-18"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+						<ObjectList Name="Entries">
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{2178137A-86C2-4C29-BA46-4B9C1242F5E0}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="GameplayLoop" ID="{0E991256-A14F-4D70-8DCA-5A9390E17388}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Gameplay" ID="{D1D8FEBF-FDC9-4DFF-A7AE-B52FB3E99991}" WorkUnitID="{0BCE2BB1-0043-45E2-8839-F64609707E1D}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{514BE4EB-2D40-4960-88AE-7BB675614353}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="MainMenuLoop" ID="{83F29B6A-935B-4799-AD39-8D2E210CF76C}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="MainMenu" ID="{BF1B41F7-1571-45BB-AE2F-6D484432908F}" WorkUnitID="{0BCE2BB1-0043-45E2-8839-F64609707E1D}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+							<Reference>
+								<Local>
+									<MultiSwitchEntry Name="" ID="{CC7C07AA-FB14-4221-918A-C7FBFA8AB429}">
+										<ReferenceList>
+											<Reference Name="AudioNode">
+												<ObjectRef Name="StationLoop" ID="{53C90CFD-1377-4B9F-AB5D-C03D4B463461}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+											</Reference>
+										</ReferenceList>
+										<ObjectLists>
+											<ObjectList Name="EntryPath">
+												<Reference>
+													<ObjectRef Name="Station" ID="{C60930B1-9FEA-493A-AFB9-E74E9821C4C5}" WorkUnitID="{0BCE2BB1-0043-45E2-8839-F64609707E1D}"/>
+												</Reference>
+											</ObjectList>
+										</ObjectLists>
+									</MultiSwitchEntry>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</MusicSwitchContainer>
+			</ChildrenList>
+		</WorkUnit>
+	</InteractiveMusic>
+</WwiseDocument>

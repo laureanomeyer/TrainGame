@@ -173,7 +173,6 @@ public class PauseMenuManager : MonoBehaviour
         GameManager.Instance.GoToMainMenu();
         Cursor.visible = true;
 
-        MusicManager.Instance.SetMenuMusic();
     }
 
     public void ToggleOptions()

@@ -1,0 +1,2941 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{9DBECBE9-C91B-4667-9238-C90962E6269D}" SchemaVersion="119">
+	<AudioObjects>
+		<WorkUnit Name="SFX" ID="{9DBECBE9-C91B-4667-9238-C90962E6269D}" PersistMode="Standalone">
+			<ChildrenList>
+				<RandomSequenceContainer Name="DeathScream" ID="{ABB03436-E66B-4E65-B83B-A7DA8D3DB6D2}" ShortID="656935842">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="17"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismLoop" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+						<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+						<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.5"/>
+						<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Sound Name="SFXDeathScream1" ID="{DA27C99F-6A74-4BD1-8A81-BDF1591C6798}" ShortID="293781441">
+							<PropertyList>
+								<Property Name="Weight" Type="Real64">
+									<ValueList>
+										<Value>99</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXDeathScream1" ID="{9C9BA949-13EF-4F4C-8653-4B16601D36E6}">
+									<Language>SFX</Language>
+									<AudioFile>SFXDeathScream1.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="464316549"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXDeathScream1" ID="{9C9BA949-13EF-4F4C-8653-4B16601D36E6}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFXDeathScream2" ID="{DF56A804-1930-494E-A746-F3EBFEB98D81}" ShortID="357256019">
+							<PropertyList>
+								<Property Name="Weight" Type="Real64">
+									<ValueList>
+										<Value>99</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXDeathScream2" ID="{4A03961B-8B44-4534-B651-08DADA4B35D7}">
+									<Language>SFX</Language>
+									<AudioFile>SFXDeathScream2.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1044119064"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXDeathScream2" ID="{4A03961B-8B44-4534-B651-08DADA4B35D7}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFXDeathScream3" ID="{90BB4BA7-796C-431F-95F3-1A3908F98EA7}" ShortID="650418321">
+							<PropertyList>
+								<Property Name="Weight" Type="Real64">
+									<ValueList>
+										<Value>99</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXDeathScream3" ID="{FD1BAA16-E591-4652-9E60-1FAAD5BE0BE8}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0768978507737756"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.248787164268096"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXDeathScream3.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="780149504"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXDeathScream3" ID="{FD1BAA16-E591-4652-9E60-1FAAD5BE0BE8}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFXDeathScream4" ID="{5FEB3FF7-8E4E-450E-BA36-CB951234F941}" ShortID="263463573">
+							<PropertyList>
+								<Property Name="Weight" Type="Real64">
+									<ValueList>
+										<Value>1</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXDeathScream4" ID="{3A148C64-ADC3-4EE6-BA17-BFBB9A392B89}">
+									<PropertyList>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimBegin" Type="Real64" Value="0.179839011301732"/>
+										<Property Name="TrimEnd" Type="Real64" Value="3.5168517765672"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXDeathScream4.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="892359015"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXDeathScream4" ID="{3A148C64-ADC3-4EE6-BA17-BFBB9A392B89}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+					<ObjectLists>
+						<ObjectList Name="Effects">
+							<Reference>
+								<Local>
+									<EffectSlot Name="" ID="{7499125B-AD73-4834-9629-0DEF3B404CE9}" ShortID="179010142">
+										<ReferenceList>
+											<Reference Name="Effect">
+												<Custom>
+													<Effect Name="Peak Limiter (Custom)" ID="{9BF95F76-654C-4B1B-9C4A-2B667A63AFEE}" ShortID="821608076" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+														<PropertyList>
+															<Property Name="Ratio" Type="Real32" Value="20"/>
+															<Property Name="Threshold" Type="Real32" Value="-12"/>
+														</PropertyList>
+													</Effect>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</Local>
+							</Reference>
+						</ObjectList>
+					</ObjectLists>
+				</RandomSequenceContainer>
+				<Folder Name="Weapon Reloads" ID="{6B16F228-6877-4ECC-B3F8-85C636C68B21}" ShortID="214219434">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Folder Name="Revolver" ID="{5DD28E64-9306-43B9-9DDB-1ABC44C8BE49}" ShortID="629116259">
+							<ChildrenList>
+								<Sound Name="SFXReloadMusket" ID="{0B6E40BC-938E-4087-B619-CA932602696A}" ShortID="954762541">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXReloadMusket" ID="{206909D4-81CA-4AC9-8AE7-AB4FAF4C8817}">
+											<Language>SFX</Language>
+											<AudioFile>SFXReloadMusket.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="978036120"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{A3B77C5E-1DFC-4D0E-9585-8B7519440C95}" ShortID="633982487">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{5B97F36A-BC8A-46D3-8931-03894B16B742}" ShortID="203733891" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXReloadMusket" ID="{206909D4-81CA-4AC9-8AE7-AB4FAF4C8817}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXMusketReloaded" ID="{24CB619C-5121-4D4C-B8EA-55B49389CFE6}" ShortID="1069028049">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXMusketReloaded" ID="{56E0D121-DB19-4903-8577-FEBF2E3DB041}">
+											<Language>SFX</Language>
+											<AudioFile>SFXMusketReloaded.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="593083835"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{62AD3C2A-4BDC-46BB-A6AB-4394967AEB17}" ShortID="273181340">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{D2B6BEB3-201C-4D35-B01A-C6DFF1FEF04C}" ShortID="222155734" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXMusketReloaded" ID="{56E0D121-DB19-4903-8577-FEBF2E3DB041}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Rifle" ID="{1DCB50B1-DB1C-4524-A3B2-47CCBBD276C0}" ShortID="177972395">
+							<ChildrenList>
+								<Sound Name="SFXReloadRifle" ID="{45AEAAFE-D2D8-4036-B302-A953BBFE049D}" ShortID="882084757">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXReloadRifle" ID="{3322BA13-B010-4AC7-8594-58CA5453D6C6}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.139734034384006"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.397783017589506"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXReloadRifle.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="86641113"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{2F5E5565-FB07-476F-BF4A-AF6A7543300C}" ShortID="952196562">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{C637CB32-3E90-4710-B72D-5EFBE5279C4C}" ShortID="533506387" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Ratio" Type="Real32" Value="20"/>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXReloadRifle" ID="{3322BA13-B010-4AC7-8594-58CA5453D6C6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXRifleReloaded" ID="{139B4E07-912E-4B7E-8BAA-A58D017803A6}" ShortID="913040568">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXRifleReloaded" ID="{47AC93F5-04B9-4463-8424-F382DBC97BB7}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0257581917229043"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0704057240426051"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.551225302870152"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXRifleReloaded.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="37471254"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{0965F907-9282-48DE-B79E-B6E4C988F9B7}" ShortID="158436348">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{EF39333D-5775-4A47-A0DF-283B58E5EB3D}" ShortID="722549935" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Ratio" Type="Real32" Value="20"/>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXRifleReloaded" ID="{47AC93F5-04B9-4463-8424-F382DBC97BB7}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Shotgun" ID="{E5E4347C-689C-40DB-A666-AED2BF58BAD4}" ShortID="749896825">
+							<ChildrenList>
+								<Sound Name="SFXShotgunReloaded" ID="{051E91BF-8402-4078-B9A4-7EBCCF35B843}" ShortID="439325526">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXShotgunReloaded" ID="{B4F65F62-525F-4F7F-A0A5-2ADE33694200}">
+											<Language>SFX</Language>
+											<AudioFile>SFXShotgunReloaded.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="815395009"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{8DBA7BA2-590A-48BC-A1A8-D89D5B4E5579}" ShortID="573848316">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{78D0DB82-CDCB-41AE-9D8C-8AD09EB69034}" ShortID="477468143" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXShotgunReloaded" ID="{B4F65F62-525F-4F7F-A0A5-2ADE33694200}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<RandomSequenceContainer Name="ReloadShotgun" ID="{D6FB98DE-B658-405D-95C5-2BA9C21670B2}" ShortID="209098657">
+									<PropertyList>
+										<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+										<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="1"/>
+										<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.5"/>
+										<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+										<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="SFXBuildUpReloadShotgun" ID="{3EE15456-2FEA-40C7-92A7-1628AFC9EDC5}" ShortID="986279911">
+											<PropertyList>
+												<Property Name="OverrideEffect" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFXShotgunReloaded" ID="{FEDA67AE-A7ED-4CB8-96CD-DB3C15274847}">
+													<PropertyList>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.130257609019703"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.256853357544877"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFXShotgunReloaded.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="507595182"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{049BBE42-4534-4571-8379-574ECB957C58}" ShortID="608247765">
+																<ReferenceList>
+																	<Reference Name="Effect">
+																		<Custom>
+																			<Effect Name="Guitar Distortion (Custom)" ID="{D70E7DED-4116-4A24-B2F3-6FD59550B2D4}" ShortID="256074110" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+																				<PropertyList>
+																					<Property Name="PreEQBand1Enable" Type="bool" Value="True"/>
+																					<Property Name="PreEQBand1Frequency" Type="Real32" Value="7029"/>
+																					<Property Name="PreEQBand1Gain" Type="Real32" Value="3.5"/>
+																					<Property Name="PreEQBand2FilterType" Type="int32" Value="2"/>
+																					<Property Name="PreEQBand2Gain" Type="Real32" Value="-11.5"/>
+																				</PropertyList>
+																			</Effect>
+																		</Custom>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{81E82498-B619-40E1-A30B-B5CE961E4B1A}" ShortID="40389718">
+																<ReferenceList>
+																	<Reference Name="Effect">
+																		<Custom>
+																			<Effect Name="Peak Limiter (Custom)" ID="{CA54A1C8-BEDF-414F-B8DA-74244669A324}" ShortID="64978113" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																				<PropertyList>
+																					<Property Name="Threshold" Type="Real32" Value="-3"/>
+																				</PropertyList>
+																			</Effect>
+																		</Custom>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+											<ActiveSourceList>
+												<ActiveSource Name="SFXShotgunReloaded" ID="{FEDA67AE-A7ED-4CB8-96CD-DB3C15274847}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="SFXReloadShotgun" ID="{B194C5D1-E14C-4DD3-B3BC-C519901D00D1}" ShortID="437597003">
+											<PropertyList>
+												<Property Name="OverrideEffect" Type="bool" Value="True"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="SFXReloadShotgun" ID="{8CABD69B-56EE-4E20-9233-8DDABC11FA0E}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0175804717637387"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.0184594953519256"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.363915765509391"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>SFXReloadShotgun.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="89444623"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ObjectLists>
+												<ObjectList Name="Effects">
+													<Reference>
+														<Local>
+															<EffectSlot Name="" ID="{4F44774E-FB5D-470D-8195-251DD96F8CDB}" ShortID="302924043">
+																<ReferenceList>
+																	<Reference Name="Effect">
+																		<Custom>
+																			<Effect Name="Peak Limiter (Custom)" ID="{C23C7849-E7DF-481A-9D1A-A92371DCA6CE}" ShortID="58031348" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																				<PropertyList>
+																					<Property Name="Threshold" Type="Real32" Value="-3"/>
+																				</PropertyList>
+																			</Effect>
+																		</Custom>
+																	</Reference>
+																</ReferenceList>
+															</EffectSlot>
+														</Local>
+													</Reference>
+												</ObjectList>
+											</ObjectLists>
+											<ActiveSourceList>
+												<ActiveSource Name="SFXReloadShotgun" ID="{8CABD69B-56EE-4E20-9233-8DDABC11FA0E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Playlist">
+											<Reference>
+												<ObjectRef Name="SFXBuildUpReloadShotgun" ID="{3EE15456-2FEA-40C7-92A7-1628AFC9EDC5}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+											</Reference>
+											<Reference>
+												<ObjectRef Name="SFXReloadShotgun" ID="{B194C5D1-E14C-4DD3-B3BC-C519901D00D1}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</RandomSequenceContainer>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Weapon Shots" ID="{7CC69442-CAA5-4296-BC96-AE6E32F2ADA8}" ShortID="242779377">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Folder Name="Revolver" ID="{F4B4E029-4844-43C3-AA5D-3F423BDABE84}" ShortID="1008426208">
+							<ChildrenList>
+								<Sound Name="RevolverShot" ID="{DA7BCBAF-39B5-4012-866B-D51FF38E2930}" ShortID="62759586">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="RevolverShot" ID="{75127826-26DD-4EE5-9E80-1D73E99491D1}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.30675664688186"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0818017725018294"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.599879665013422"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>RevolverShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="286403366"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{E8BBFE4F-6EBE-47FA-A195-3100C3D8C95B}" ShortID="966154415">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{1AAC72F7-2E0D-466A-8EDC-F61CE16E1162}" ShortID="477875033" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-9"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="RevolverShot" ID="{75127826-26DD-4EE5-9E80-1D73E99491D1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Shotgun" ID="{E0B2F6F1-54AB-4B06-9942-4474146C0D88}" ShortID="118888316">
+							<ChildrenList>
+								<Sound Name="ShotgunShot" ID="{FC57F7C9-BA4C-4FCB-9B84-66B8639EEAAA}" ShortID="648957447">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="ShotgunShot" ID="{35192549-218F-41E5-8B79-923AC4C7E69D}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.146119196682657"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0284120660216278"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.714360517115213"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>ShotgunShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="151899852"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{CFFE8E5F-CBE7-412F-A926-D98162697193}" ShortID="25881238">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{C3ECFFD1-E47B-4A74-B092-C523579C0DC2}" ShortID="308296023" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="ShotgunShot" ID="{35192549-218F-41E5-8B79-923AC4C7E69D}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Rifle" ID="{3F69284C-F846-4E3F-9DD4-E802647B957E}" ShortID="822958563">
+							<ChildrenList>
+								<Sound Name="RifleShot" ID="{57308BF8-9586-4161-9614-FF01A510929F}" ShortID="276776566">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="CarbineShot" ID="{48D1E6F6-313A-439C-A0B2-BAA1F591B044}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0937100187007073"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimBegin" Type="Real64" Value="0.0233154215058518"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.507810032035125"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>CarbineShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="331249719"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{79BC2983-6AA4-43A0-A389-07AACEE02E6A}" ShortID="776504568">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{68D5F3D9-BACA-49E2-996D-076311CCEAF7}" ShortID="806857144" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="CarbineShot" ID="{48D1E6F6-313A-439C-A0B2-BAA1F591B044}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Defaults" ID="{7416A49C-AE25-4F32-B818-6442EC287DF1}" ShortID="424829117">
+							<ChildrenList>
+								<Sound Name="SFXDefaultShot" ID="{6146933D-B763-4313-AA01-C595B4E13B72}" ShortID="543649609">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXDefaultShot" ID="{AB373EB4-8A24-462A-B26C-88620147BDFA}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.182037564029596"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.593789196953682"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXDefaultShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="645304242"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{547F3E03-5A84-4D79-9D3C-30B333A45A42}" ShortID="133194391">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{12E80B0D-71D5-4503-9F27-2DE9FDD0D556}" ShortID="433767231" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-9"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXDefaultShot" ID="{AB373EB4-8A24-462A-B26C-88620147BDFA}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXEnemyShot" ID="{A8D0191F-EAD4-49ED-B279-DE0C9AD6544E}" ShortID="553077694">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXEnemyShot" ID="{DC82EF35-5DA7-4E0A-8DFA-A0C4FDACE20E}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.205554110090251"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.700992221589828"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXEnemyShot.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="747147774"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{A6D66A4A-20C8-4E43-9D8F-A8DE7300DB40}" ShortID="959008906">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{C6D973A9-FD21-4325-8311-6DF7E0942612}" ShortID="612220275" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-9"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXEnemyShot" ID="{DC82EF35-5DA7-4E0A-8DFA-A0C4FDACE20E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Wagon Related" ID="{D13E6598-B0DC-485C-A400-ABA08813FD2B}" ShortID="4863746">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="20"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<RandomSequenceContainer Name="WagonHits" ID="{6A4E4AFD-430E-4BE9-A13A-64D5AF534334}" ShortID="558910016">
+							<PropertyList>
+								<Property Name="RandomAvoidRepeating" Type="bool" Value="False"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFXWagonHit1" ID="{236778E4-BB4E-472F-9D28-6824143D1719}" ShortID="393583125">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXWagonHit1" ID="{772C658C-03AF-4154-9CEE-1A971097F53E}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0942241258643375"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.565344755186025"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXWagonHit1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="285136167"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXWagonHit1" ID="{772C658C-03AF-4154-9CEE-1A971097F53E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXWagonHit2" ID="{8C6D97D9-5C60-490E-BD12-EAAA435FE0FF}" ShortID="534268298">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXWagonHit2" ID="{FC358540-742E-4FE8-8F03-615952E89E2E}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.251264335638233"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXWagonHit2.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="922397588"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXWagonHit2" ID="{FC358540-742E-4FE8-8F03-615952E89E2E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXWagonHit3" ID="{37629FE7-ABB3-4FC5-81BB-4C60EA450912}" ShortID="36697763">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXWagonHit3" ID="{69185F30-EE0A-451D-9D69-7CF2BEDD4ED8}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.276961824510325"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXWagonHit3.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="105799344"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXWagonHit3" ID="{69185F30-EE0A-451D-9D69-7CF2BEDD4ED8}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{5DC98349-BC02-489C-924F-299C42A63A45}" ShortID="845790600">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{73517D13-9800-463B-A2B2-154895296D1A}" ShortID="936252993" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-6"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</RandomSequenceContainer>
+						<Folder Name="Gold Wagon" ID="{96A2BEB4-6699-4B23-A201-56022A20817D}" ShortID="923187656">
+							<ChildrenList>
+								<Sound Name="SFXCoinGain1" ID="{43E22474-1A56-4166-BB20-0279546E4410}" ShortID="6721802">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXCoinGain1" ID="{68DD1B21-ADB8-4EB0-89B7-BCC97D3340B0}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0707455890722823"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.248171034682133"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXCoinGain1.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="168213195"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{726F8BF1-7878-4F44-A591-C13586BE0106}" ShortID="907641961">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{8F6E69F8-CA60-4A89-B45F-A8FAAAAF1A6C}" ShortID="731778797" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXCoinGain1" ID="{68DD1B21-ADB8-4EB0-89B7-BCC97D3340B0}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Locomotive Related" ID="{3310D456-CC9B-40EA-94C3-B284741FFEF6}" ShortID="515577494">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="24"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Folder Name="Explosion" ID="{E6A41885-04E1-4115-8C95-5DEC5C58A048}" ShortID="154326195">
+							<ChildrenList>
+								<Sound Name="SFXExplosionBoom" ID="{EB976205-686A-4746-98C0-46B4907DF7F8}" ShortID="929251676">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXExplosionBoom" ID="{A8975296-C044-4A21-B9C7-BCE6B4493D78}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.657582938388626"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXExplosionBoom.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="655499687"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{DE9BF6E3-43DF-4829-B0D7-43C86DDBD500}" ShortID="114036548">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{4276C92D-C3E8-414F-84BE-A3A9211692B4}" ShortID="175215414" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Ratio" Type="Real32" Value="20"/>
+																			<Property Name="ReleaseTime" Type="Real32" Value="0.02"/>
+																			<Property Name="Threshold" Type="Real32" Value="-9"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXExplosionBoom" ID="{A8975296-C044-4A21-B9C7-BCE6B4493D78}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXExplosionBuildUp" ID="{9DF962CB-5334-43A0-8EE9-8CF535A87B36}" ShortID="224676852">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXExplosionBuildUp" ID="{1A2694BB-6EAA-495E-BFFB-8DADDBE84B89}">
+											<Language>SFX</Language>
+											<AudioFile>SFXExplosionBuildUp.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="830273876"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{B6325B65-C5A6-4306-AA67-DA48BE1651BB}" ShortID="609227863">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{3A4A9363-74BB-4FB9-AEB5-30EE7F055612}" ShortID="91195813" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Ratio" Type="Real32" Value="20"/>
+																			<Property Name="Threshold" Type="Real32" Value="-9"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXExplosionBuildUp" ID="{1A2694BB-6EAA-495E-BFFB-8DADDBE84B89}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Shield" ID="{CECC1632-3182-4803-950F-90037FF8ECA9}" ShortID="644061048">
+							<ChildrenList>
+								<Sound Name="SFXShieldBreak" ID="{B71FEB92-27F4-4728-897E-3EC7A3D137EA}" ShortID="1042514988">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXShieldBreak" ID="{F2C5DC89-1401-4994-9693-9C6015B7BA4E}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.196682464454976"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.796208530805687"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXShieldBreak.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="394320173"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{47794E50-7159-41BC-9EBB-E0CB3662B4AE}" ShortID="19211251">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{3E3295B3-1E5B-4D59-A10B-F6CCBB4BB417}" ShortID="951440419" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXShieldBreak" ID="{F2C5DC89-1401-4994-9693-9C6015B7BA4E}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXShieldHit" ID="{45E9EB5C-A80D-4FA4-9884-8135131B68F1}" ShortID="345896864">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXShieldHit" ID="{4FB661E7-BD29-48DF-B56A-D0902CF3FDE1}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.0699052132701422"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="0.347156398104265"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXShieldHit.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="141867543"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{AEE45D96-71A7-4DB7-8A95-31D1A675DC2D}" ShortID="571310155">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{31801A32-8E1E-49C9-89A5-1D96A6170234}" ShortID="258166714" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXShieldHit" ID="{4FB661E7-BD29-48DF-B56A-D0902CF3FDE1}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXShieldRecharge" ID="{E49CAE45-BF0A-4F19-BA9A-C212A5CE07BA}" ShortID="673585857">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXShieldRecharge" ID="{67412125-CC02-41BE-A1AF-0C8C64A49151}">
+											<Language>SFX</Language>
+											<AudioFile>SFXShieldRecharge.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="220797094"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{3F4628FE-539C-4E13-A24A-86390FA995EE}" ShortID="273760061">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{C673C607-2E94-42BD-9DA1-5E2BCD4585E5}" ShortID="1066984500" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXShieldRecharge" ID="{67412125-CC02-41BE-A1AF-0C8C64A49151}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<RandomSequenceContainer Name="Chimney" ID="{2E24C84B-9275-41A3-B5D9-11DAAB3F1403}" ShortID="115883121">
+							<PropertyList>
+								<Property Name="PlayMechanismSpecialTransitions" Type="bool" Value="True"/>
+								<Property Name="PlayMechanismSpecialTransitionsType" Type="int16" Value="3"/>
+								<Property Name="PlayMechanismSpecialTransitionsValue" Type="Real64" Value="0.6"/>
+								<Property Name="PlayMechanismStepOrContinuous" Type="int16" Value="0"/>
+								<Property Name="RandomOrSequence" Type="int16" Value="0"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFXChimneyEnd" ID="{68B2C190-C9DA-4346-9932-88DB1909062D}" ShortID="187034328">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXChimneyEnd" ID="{D9915073-5FA0-4658-8C71-4C4D6D16F3EC}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.352649837186059"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXChimneyEnd.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="216168179"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXChimneyEnd" ID="{D9915073-5FA0-4658-8C71-4C4D6D16F3EC}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXChimneyStart" ID="{F1D2C18C-EB90-49C8-A3F9-EA4432C4F178}" ShortID="522917160">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXChimneyStart" ID="{14830745-F4A1-470E-A350-306CFFB65E1B}">
+											<PropertyList>
+												<Property Name="FadeOutDuration" Type="Real64" Value="0.164429130261899"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXChimneyStart.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="584718847"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXChimneyStart" ID="{14830745-F4A1-470E-A350-306CFFB65E1B}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{7E7A7E5B-C1C1-4766-BD43-201D96CF8762}" ShortID="345617318">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{1BD1F9C8-A122-42BC-BF09-73306B9600EF}" ShortID="1012656619" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-6"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+								<ObjectList Name="Playlist">
+									<Reference>
+										<ObjectRef Name="SFXChimneyStart" ID="{F1D2C18C-EB90-49C8-A3F9-EA4432C4F178}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+									</Reference>
+									<Reference>
+										<ObjectRef Name="SFXChimneyEnd" ID="{68B2C190-C9DA-4346-9932-88DB1909062D}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+						</RandomSequenceContainer>
+						<Sound Name="SFXLocomotiveHit" ID="{B6478BF2-F569-4404-A4C5-107257E18318}" ShortID="646219566">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXLocomotiveHit" ID="{115D5FD8-3CB0-4F02-A236-2E8A6300AB6F}">
+									<Language>SFX</Language>
+									<AudioFile>SFXLocomotiveHit.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="1001095297"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{D4F2659C-9BCE-4AE1-8A3C-67C549E5BEE0}" ShortID="325091305">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{7687A99E-CF13-4215-A030-18C7B6D061C4}" ShortID="933520504" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Ratio" Type="Real32" Value="20"/>
+																	<Property Name="Threshold" Type="Real32" Value="-9"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXLocomotiveHit" ID="{115D5FD8-3CB0-4F02-A236-2E8A6300AB6F}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Folder Name="Fuel Recharge" ID="{6870564B-953B-4801-B542-611A25D9EDC2}" ShortID="572453024">
+							<ChildrenList>
+								<Sound Name="SFXVaultOpening" ID="{C4489C8D-AB42-4DF2-B071-41D148604C3E}" ShortID="478132330">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXVaultOpening" ID="{856029C2-4E65-4FB1-9CE5-BF9E22757AD6}">
+											<Language>SFX</Language>
+											<AudioFile>SFXVaultOpening.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="563090443"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{DA3DECE6-2799-4343-A72F-4D0B539C964F}" ShortID="741863637">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{D2DB72FD-13A9-4980-94EE-823240006E07}" ShortID="864251501" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-9"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXVaultOpening" ID="{856029C2-4E65-4FB1-9CE5-BF9E22757AD6}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<BlendContainer Name="LowFuel" ID="{6916FC75-F86D-4418-B2B1-35EDF1A26C33}" ShortID="922069835">
+							<PropertyList>
+								<Property Name="BlendBehavior" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="SFXChimneyEnd" ID="{18FC133B-D490-48C6-B429-1E566A35CAD1}" ShortID="1058233258">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXChimneyEnd" ID="{2B4E0A36-DE71-47F0-B479-3C2B76D24244}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="236.128"/>
+												<Property Name="LoopBegin" Type="Real64" Value="0.301149102498142"/>
+												<Property Name="LoopEnd" Type="Real64" Value="1.24827452409535"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+												<Property Name="TrimEnd" Type="Real64" Value="1.61609022180301"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>SFXChimneyEnd.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="10162743"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXChimneyEnd" ID="{2B4E0A36-DE71-47F0-B479-3C2B76D24244}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{1A52F360-D790-40C8-B2DD-2C55B431E8BF}" ShortID="553267120">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{F0402E8B-9A90-452C-90CE-BED4420B3B82}" ShortID="505619143" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-6"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<BlendTrackList>
+								<BlendTrack Name="New Blend Track" ID="{6F80F44B-7DB9-440B-A4E0-F7B50213C741}" ShortID="112222834">
+									<PropertyList>
+										<Property Name="EnableCrossFading" Type="bool" Value="True"/>
+									</PropertyList>
+									<ObjectLists>
+										<ObjectList Name="RTPC">
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{D4D6C5E5-00AD-4B77-9B27-B0B70EF835CC}" ShortID="322414420">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Pitch"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="LowFuelVolume" ID="{51D7C67B-528A-47E8-8164-A1192616E17A}" WorkUnitID="{B9ED8F47-064C-449A-A2D7-F09C96F02424}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{3DD4AC8D-B34D-4099-8695-1F0BB8195D88}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="65537"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>0</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>70</XPos>
+																				<YPos>-162</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Exp1</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>1300</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<RTPC Name="" ID="{0176E900-A0B9-4355-91F1-31C873C0053F}" ShortID="823297356">
+														<PropertyList>
+															<Property Name="PropertyName" Type="string" Value="Volume"/>
+														</PropertyList>
+														<ReferenceList>
+															<Reference Name="ControlInput">
+																<ObjectRef Name="LowFuelVolume" ID="{51D7C67B-528A-47E8-8164-A1192616E17A}" WorkUnitID="{B9ED8F47-064C-449A-A2D7-F09C96F02424}"/>
+															</Reference>
+															<Reference Name="Curve">
+																<Custom>
+																	<Curve Name="" ID="{0CA7EB9B-7BDA-4569-98F9-E8663E55E029}">
+																		<PropertyList>
+																			<Property Name="Flags" Type="int32" Value="3"/>
+																		</PropertyList>
+																		<PointList>
+																			<Point>
+																				<XPos>0</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>5</Flags>
+																			</Point>
+																			<Point>
+																				<XPos>70</XPos>
+																				<YPos>-200</YPos>
+																				<Flags>0</Flags>
+																				<SegmentShape>Exp1</SegmentShape>
+																			</Point>
+																			<Point>
+																				<XPos>100</XPos>
+																				<YPos>0</YPos>
+																				<Flags>37</Flags>
+																			</Point>
+																		</PointList>
+																	</Curve>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</RTPC>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<BlendTrackAssocList>
+										<BlendTrackAssoc>
+											<ItemRef Name="SFXChimneyEnd" ID="{18FC133B-D490-48C6-B429-1E566A35CAD1}"/>
+										</BlendTrackAssoc>
+									</BlendTrackAssocList>
+								</BlendTrack>
+							</BlendTrackList>
+						</BlendContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Legacy Related" ID="{F4CD0DB5-F088-4594-BA27-5D500FB41B25}" ShortID="1048560879">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="15"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Sound Name="SFXLegacyUnlocked" ID="{5A14BBD7-11A9-4EB7-B79E-1FAA74ECE2EF}" ShortID="921558855">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXLegacyUnlockedGuitar" ID="{40AE89A2-4113-4952-B835-08B17FEFEE6A}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.454976303317536"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="2.64454976303318"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXLegacyUnlockedGuitar.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="216353861"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{8D5D5B62-2540-4FE6-845F-110270E07D7C}" ShortID="874826071">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{4B2350B9-E697-4D1B-A003-C17C462B8F17}" ShortID="763100896" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-3"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXLegacyUnlockedGuitar" ID="{40AE89A2-4113-4952-B835-08B17FEFEE6A}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="UI" ID="{86254B0D-3BF4-4F4B-A4B4-F8DF92EAC287}" ShortID="657313215">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="5"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Sound Name="SFXWagonMoved" ID="{0FC0DE73-245D-4C99-97E2-818F1945EED6}" ShortID="178652409">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXWagonMoved" ID="{394C4E7F-FDF2-4469-AA82-51447E3E2B78}">
+									<Language>SFX</Language>
+									<AudioFile>SFXWagonMoved.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="317962840"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{E0AA7920-13F1-44E8-BDAF-7C9A97553C91}" ShortID="244572708">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{A13F936B-DD1C-4CDF-ADF0-B5414BB6640F}" ShortID="207252608" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-3"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXWagonMoved" ID="{394C4E7F-FDF2-4469-AA82-51447E3E2B78}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFXItemPurchase" ID="{F7257C41-648F-4FF7-9825-6BD8ACD5C1A9}" ShortID="988073916">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXItemPurchase" ID="{3712C169-5A8A-432A-BE19-2F6E0364AEDF}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0619614986859458"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.277196178331863"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXItemPurchase.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="829282407"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXItemPurchase" ID="{3712C169-5A8A-432A-BE19-2F6E0364AEDF}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFXWagonAppear" ID="{EF5F1553-8945-484B-AAD5-FFBD4C39F2D6}" ShortID="596987942">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXWagonAppear" ID="{801934AA-74A9-4B3A-A959-1AE6F7284F8D}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0838368485469502"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.226972931431987"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXWagonAppear.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="790452055"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{C8099323-F826-48E7-A18F-95B3BAAD43FF}" ShortID="211007231">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{20F3E3AC-E9A7-41E3-AB06-0401D0247E76}" ShortID="872485562" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-9"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXWagonAppear" ID="{801934AA-74A9-4B3A-A959-1AE6F7284F8D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Sound Name="SFXWagonDisappear" ID="{E17D5079-DA83-4211-8BB9-811F6535D459}" ShortID="991513588">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXWagonDisappear" ID="{BDE78745-5D9F-4466-8124-C5E41B49F570}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.0639348570669551"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="0.157216861640053"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXWagonDisappear.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="446651053"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{EC28FCD2-6885-4E35-A344-2CA92EE705F4}" ShortID="979353321">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{D767A593-5F09-4F4E-AF51-118B78392030}" ShortID="125981458" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-9"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXWagonDisappear" ID="{BDE78745-5D9F-4466-8124-C5E41B49F570}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+						<Folder Name="Buttons" ID="{D4ADAE3D-B440-41A5-A3B5-657A1C35A92F}" ShortID="615785981">
+							<ChildrenList>
+								<Sound Name="SFXButtonHover" ID="{C84318C6-E498-4A87-8307-D20B75E68D1C}" ShortID="1030558057">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXButtonHover" ID="{37FD1F1F-173E-4299-A4FA-DBC4BE7DAD00}">
+											<Language>SFX</Language>
+											<AudioFile>SFXButtonHover.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="209463273"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{D96DEC8F-53FF-4750-8EA9-563A673D24A9}" ShortID="134806870">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{A534A26E-529A-4921-A0E2-21E0EB77DA0B}" ShortID="846932205" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXButtonHover" ID="{37FD1F1F-173E-4299-A4FA-DBC4BE7DAD00}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="SFXButtonPressed" ID="{ADF42CE2-D18B-40D8-9EBF-CCF58C1D991C}" ShortID="307509332">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="SFXButtonPressed" ID="{02EFAC09-767D-4C66-BC95-070AEAB01520}">
+											<Language>SFX</Language>
+											<AudioFile>SFXButtonPressed.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="593356474"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{8BC25DFD-4D13-4EA9-9F02-F0286D981E72}" ShortID="741182275">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{71B918EA-8B58-46CE-923B-7796CCB499CF}" ShortID="403588062" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-6"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="SFXButtonPressed" ID="{02EFAC09-767D-4C66-BC95-070AEAB01520}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Card Flips" ID="{3CB68A10-13A8-4708-9AD1-C115DAC6F226}" ShortID="796568026">
+							<ChildrenList>
+								<RandomSequenceContainer Name="CardFlipRandom" ID="{A917DF3D-2350-4DCF-8714-B662E8FAC09B}" ShortID="840615400">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="CardFlip" ID="{4293FBF6-F648-4D7B-9A71-CD796D7B23A6}" ShortID="711908392">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CardFlip" ID="{31EAF762-2449-478D-82DE-5B86052DBF2E}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.0845408346330998"/>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CardFlip.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="858782213"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CardFlip" ID="{31EAF762-2449-478D-82DE-5B86052DBF2E}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="CardFlip2" ID="{239D938B-3309-4075-90C7-D4639BEE36A6}" ShortID="304487121">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="CardFlip2" ID="{706FB2DF-8F65-44FC-BE42-24A3243F67F3}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.103975674230941"/>
+														<Property Name="LoopBegin" Type="Real64" Value="0"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>CardFlip2.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="844074323"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="CardFlip2" ID="{706FB2DF-8F65-44FC-BE42-24A3243F67F3}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{ED61FA42-BF84-4C41-974A-8BA00DC63889}" ShortID="829769943">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{EEBA6FB6-03CB-4409-8C52-0576A7FF2EF4}" ShortID="783447899" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</RandomSequenceContainer>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Arrival Bell" ID="{D7EA8A34-C3C2-40BA-AA01-8F25C9283A21}" ShortID="417792521">
+					<ChildrenList>
+						<Sound Name="SFXArrival" ID="{FECBD692-6FD3-4B76-BD5D-EBC9AB2C2F9A}" ShortID="284450181">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<AudioFileSource Name="SFXArrival" ID="{D7D9A6C4-0B2B-4891-9399-439D72D8AC4D}">
+									<PropertyList>
+										<Property Name="FadeOutDuration" Type="Real64" Value="0.306359143923173"/>
+										<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+										<Property Name="TrimEnd" Type="Real64" Value="1.89458944268278"/>
+									</PropertyList>
+									<Language>SFX</Language>
+									<AudioFile>SFXArrival.wav</AudioFile>
+									<MediaIDList>
+										<MediaID ID="182801072"/>
+									</MediaIDList>
+								</AudioFileSource>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{EB438B61-FAD4-44C7-86F8-ED47609F8FE4}" ShortID="782006430">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{BA230B35-D7C2-4999-BDD5-CD5D15E5FC36}" ShortID="804118558" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-3"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="SFXArrival" ID="{D7D9A6C4-0B2B-4891-9399-439D72D8AC4D}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player" ID="{A4471537-15D5-4846-9D36-FF8AC817575B}" ShortID="32170570">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="26"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<SwitchContainer Name="Steps" ID="{DA01DF82-5B9B-43BD-9D1F-B96A98F99E21}" ShortID="868774339">
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="DefaultSwitchOrState">
+									<ObjectRef Name="Wood" ID="{1492D294-EA1F-47CF-B2F5-2C7C5CFDBFB2}" WorkUnitID="{A380850C-9CAA-4399-ABB1-EABD1FA6C25F}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+								<Reference Name="SwitchGroupOrStateGroup">
+									<ObjectRef Name="Steps" ID="{7ED5157C-706D-4CFA-8E3D-4156D14AB8A1}" WorkUnitID="{A380850C-9CAA-4399-ABB1-EABD1FA6C25F}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<RandomSequenceContainer Name="MetalSteps" ID="{21C97BEB-657B-4512-ABAC-B2CF929A1E54}" ShortID="613375905">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="PasosMetal" ID="{86337CC0-4676-48CE-9058-81C9723A6D4D}" ShortID="692817448">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosMetal" ID="{8DA3FD11-9819-4EA5-B814-6B3AB58D19A8}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.268296263365444"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.08640703615224"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.03077487405218"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosMetal.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="274576406"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosMetal" ID="{8DA3FD11-9819-4EA5-B814-6B3AB58D19A8}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosMetal_01" ID="{120CB4B3-2D61-4BF5-ADB6-BC5CFAF4228E}" ShortID="645075619">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosMetal" ID="{591068F4-F8FD-484E-82F0-B27210F33862}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.268296263365444"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="4.23952260277824"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.2255304685977"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosMetal.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="566600937"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosMetal" ID="{591068F4-F8FD-484E-82F0-B27210F33862}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosMetal_02" ID="{449CF270-76A2-4CC4-8D42-3424161326DB}" ShortID="293942281">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosMetal" ID="{D40A7E9F-7433-4ED7-9D58-BBC9C38D9B5B}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.268296263365444"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="7.55093223666502"/>
+														<Property Name="TrimEnd" Type="Real64" Value="8.56887934661042"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosMetal.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="968979326"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosMetal" ID="{D40A7E9F-7433-4ED7-9D58-BBC9C38D9B5B}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosMetal_03" ID="{0679BEB7-71A7-4EB3-AED9-4398769BBBED}" ShortID="900394859">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosMetal" ID="{095096D9-F01D-417C-9435-45B0FB9661BE}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.268296263365444"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="9.76186466046273"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosMetal.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="869322980"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosMetal" ID="{095096D9-F01D-417C-9435-45B0FB9661BE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosMetal_04" ID="{A10E751D-C365-46F7-A93A-47897B4E99C9}" ShortID="5637364">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosMetal" ID="{3004D03E-BD40-4A22-A4F4-1309B4B053C9}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.268296263365444"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="6.41798200290817"/>
+														<Property Name="TrimEnd" Type="Real64" Value="7.50396081509529"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosMetal.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="453472993"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosMetal" ID="{3004D03E-BD40-4A22-A4F4-1309B4B053C9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{C4382222-A764-4572-A5CC-35E0B4C0602C}" ShortID="616599733">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{C29A3437-48AF-411E-BA74-10E5B0DD8DFD}" ShortID="572354433" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</RandomSequenceContainer>
+								<RandomSequenceContainer Name="WoodSteps" ID="{E129B784-FA5E-4D5E-9D9B-C0A23317472C}" ShortID="19953105">
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<Sound Name="PasosHuecosMadera" ID="{829A4B43-EB18-4B05-BA07-A9E36891A286}" ShortID="744228006">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosHuecosMadera" ID="{5A1E37E7-D542-47FD-95B6-A5E17725C0CE}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.142318774765386"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="0.466241322286684"/>
+														<Property Name="TrimEnd" Type="Real64" Value="0.756154895200137"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosHuecosMadera.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="310511638"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosHuecosMadera" ID="{5A1E37E7-D542-47FD-95B6-A5E17725C0CE}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosHuecosMadera_01" ID="{F7132271-8E4D-42C6-8B7B-F8AD9F607A5C}" ShortID="486504205">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosHuecosMadera" ID="{A61584D3-A4C4-44FC-92B6-1A43576F7501}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.142318774765386"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.23078785885003"/>
+														<Property Name="TrimEnd" Type="Real64" Value="1.48833253071201"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosHuecosMadera.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="172418319"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosHuecosMadera" ID="{A61584D3-A4C4-44FC-92B6-1A43576F7501}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosHuecosMadera_02" ID="{2ED0E559-EBD4-47F6-8EDD-3084B82F9783}" ShortID="54038032">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosHuecosMadera" ID="{35C2F7FC-8861-4A8F-91B6-362468054ED9}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.142318774765386"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="1.92550641912383"/>
+														<Property Name="TrimEnd" Type="Real64" Value="2.19662315059436"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosHuecosMadera.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="185582646"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosHuecosMadera" ID="{35C2F7FC-8861-4A8F-91B6-362468054ED9}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosHuecosMadera_03" ID="{A68A0B14-A1D9-4361-8BC7-9B9A940B5A10}" ShortID="187046742">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosHuecosMadera" ID="{9C12DD4C-77D8-45F5-B10E-498C1CCB34E2}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.142318774765386"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="3.25021685110135"/>
+														<Property Name="TrimEnd" Type="Real64" Value="3.54721096373212"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosHuecosMadera.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="58485947"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosHuecosMadera" ID="{9C12DD4C-77D8-45F5-B10E-498C1CCB34E2}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+										<Sound Name="PasosHuecosMadera_04" ID="{632779E2-11F3-4901-9415-534CE9915BBA}" ShortID="1027078435">
+											<ReferenceList>
+												<Reference Name="Conversion">
+													<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+												</Reference>
+												<Reference Name="OutputBus">
+													<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+												</Reference>
+											</ReferenceList>
+											<ChildrenList>
+												<AudioFileSource Name="PasosHuecosMadera" ID="{86107714-151C-428C-91F5-1445920BA73C}">
+													<PropertyList>
+														<Property Name="FadeOutDuration" Type="Real64" Value="0.142318774765386"/>
+														<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+														<Property Name="TrimBegin" Type="Real64" Value="4.69224797063704"/>
+														<Property Name="TrimEnd" Type="Real64" Value="5.05875330804183"/>
+													</PropertyList>
+													<Language>SFX</Language>
+													<AudioFile>PasosHuecosMadera.wav</AudioFile>
+													<MediaIDList>
+														<MediaID ID="372214588"/>
+													</MediaIDList>
+												</AudioFileSource>
+											</ChildrenList>
+											<ActiveSourceList>
+												<ActiveSource Name="PasosHuecosMadera" ID="{86107714-151C-428C-91F5-1445920BA73C}" Platform="Linked"/>
+											</ActiveSourceList>
+										</Sound>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{2824CD52-2137-463F-8074-E38C021E9107}" ShortID="1021629478">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{AF9F56D6-CC72-41F9-B4EA-5D41689E3308}" ShortID="1019467221" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+								</RandomSequenceContainer>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{F7A4D0CE-DBBD-4401-8DCE-6CF190C2CA66}" ShortID="916267345">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{9C0CD15E-948F-4D3C-A846-E9DF72EED704}" ShortID="90724164" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Threshold" Type="Real32" Value="-18"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<GroupingInfo>
+								<GroupingBehaviorList>
+									<GroupingBehavior>
+										<ItemRef Name="WoodSteps" ID="{E129B784-FA5E-4D5E-9D9B-C0A23317472C}"/>
+									</GroupingBehavior>
+									<GroupingBehavior>
+										<ItemRef Name="MetalSteps" ID="{21C97BEB-657B-4512-ABAC-B2CF929A1E54}"/>
+									</GroupingBehavior>
+								</GroupingBehaviorList>
+								<GroupingList>
+									<Grouping>
+										<SwitchRef Name="Metal" ID="{837FA53D-2BF9-45F9-9C7D-06B01046FCE8}"/>
+										<ItemList>
+											<ItemRef Name="MetalSteps" ID="{21C97BEB-657B-4512-ABAC-B2CF929A1E54}"/>
+										</ItemList>
+									</Grouping>
+									<Grouping>
+										<SwitchRef Name="Wood" ID="{1492D294-EA1F-47CF-B2F5-2C7C5CFDBFB2}"/>
+										<ItemList>
+											<ItemRef Name="WoodSteps" ID="{E129B784-FA5E-4D5E-9D9B-C0A23317472C}"/>
+										</ItemList>
+									</Grouping>
+								</GroupingList>
+							</GroupingInfo>
+						</SwitchContainer>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Environment" ID="{0BCEB5BE-C484-4156-BCDE-5DA67341EC3F}" ShortID="469626201">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="16"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<BlendContainer Name="Weapon Store Music" ID="{A6C00ACC-854B-4095-9148-1CCECB5D03AF}" ShortID="798809751">
+							<PropertyList>
+								<Property Name="3DSpatialization" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Attenuation">
+									<Custom>
+										<Attenuation Name="Attenuation (Custom)" ID="{69A46650-8CCB-4238-ADAB-3419F7B6062B}" ShortID="331398326">
+											<CurveUsageInfoList>
+												<VolumeDryUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="Custom">
+														<Curve Name="VolumeDry" ID="{EA4452E4-F468-4CA5-8D9A-7FBDC086F76B}">
+															<PropertyList>
+																<Property Name="Flags" Type="int32" Value="3"/>
+															</PropertyList>
+															<PointList>
+																<Point>
+																	<XPos>0</XPos>
+																	<YPos>0</YPos>
+																	<Flags>5</Flags>
+																</Point>
+																<Point>
+																	<XPos>13.7881</XPos>
+																	<YPos>-1.09297</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>22.64151</XPos>
+																	<YPos>-4.26696</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>41.94485</XPos>
+																	<YPos>-6.18502</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>75.18142</XPos>
+																	<YPos>-11.96028</YPos>
+																	<Flags>0</Flags>
+																</Point>
+																<Point>
+																	<XPos>100</XPos>
+																	<YPos>-200</YPos>
+																	<Flags>37</Flags>
+																</Point>
+															</PointList>
+														</Curve>
+													</CurveUsageInfo>
+												</VolumeDryUsage>
+												<VolumeWetGameUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseVolumeDry"/>
+												</VolumeWetGameUsage>
+												<VolumeWetUserUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseVolumeDry"/>
+												</VolumeWetUserUsage>
+												<LowPassFilterUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</LowPassFilterUsage>
+												<HighPassFilterUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</HighPassFilterUsage>
+												<SpreadUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</SpreadUsage>
+												<FocusUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="None"/>
+												</FocusUsage>
+												<ObstructionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionVolumeUsage>
+												<ObstructionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionLPFUsage>
+												<ObstructionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</ObstructionHPFUsage>
+												<OcclusionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionVolumeUsage>
+												<OcclusionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionLPFUsage>
+												<OcclusionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</OcclusionHPFUsage>
+												<DiffractionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionVolumeUsage>
+												<DiffractionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionLPFUsage>
+												<DiffractionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</DiffractionHPFUsage>
+												<TransmissionVolumeUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionVolumeUsage>
+												<TransmissionLPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionLPFUsage>
+												<TransmissionHPFUsage>
+													<CurveUsageInfo Platform="Linked" CurveToUse="UseProject"/>
+												</TransmissionHPFUsage>
+											</CurveUsageInfoList>
+										</Attenuation>
+									</Custom>
+								</Reference>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<Sound Name="WeaponStoreRadioMusic" ID="{893789B5-4C5E-4109-B587-5055B2A0D590}" ShortID="763425508">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="OverrideEffect" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<AudioFileSource Name="WeaponStoreRadioMusic" ID="{03895731-F49B-49A2-A17D-337513218960}">
+											<PropertyList>
+												<Property Name="CrossfadeDuration" Type="Real64" Value="4697.916"/>
+												<Property Name="LoopBegin" Type="Real64" Value="10.7704866562009"/>
+												<Property Name="LoopEnd" Type="Real64" Value="53.3139089481947"/>
+												<Property Name="OverrideWavLoop" Type="bool" Value="True"/>
+											</PropertyList>
+											<Language>SFX</Language>
+											<AudioFile>WeaponStoreRadioMusic.wav</AudioFile>
+											<MediaIDList>
+												<MediaID ID="410090511"/>
+											</MediaIDList>
+										</AudioFileSource>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{A424F67F-B4BC-4CB0-904C-CE2B5BC33CDF}" ShortID="630733817">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Guitar Distortion (Custom)" ID="{5DCB8B73-7B26-44DB-94B1-18171DF85022}" ShortID="426027072" PluginName="Wwise Guitar Distortion" CompanyID="0" PluginID="126" PluginType="3">
+																		<PropertyList>
+																			<Property Name="PreEQBand1Enable" Type="bool" Value="True"/>
+																			<Property Name="PreEQBand1Gain" Type="Real32" Value="-18"/>
+																			<Property Name="PreEQBand2Enable" Type="bool" Value="True"/>
+																			<Property Name="PreEQBand2FilterType" Type="int32" Value="2"/>
+																			<Property Name="PreEQBand2Gain" Type="Real32" Value="3.5"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{F5E995B4-E45E-448A-8115-5D9E9376383F}" ShortID="184525173">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{81531D94-BCD2-47C3-8DCF-5599496DC198}" ShortID="584785122" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="WeaponStoreRadioMusic" ID="{03895731-F49B-49A2-A17D-337513218960}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+								<Sound Name="Static" ID="{33F82E66-6B58-4651-A429-3C4CB4777AB0}" ShortID="1064929484">
+									<PropertyList>
+										<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+										<Property Name="OverrideEffect" Type="bool" Value="True"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Conversion">
+											<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+										</Reference>
+										<Reference Name="OutputBus">
+											<ObjectRef Name="Master Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+										</Reference>
+									</ReferenceList>
+									<ChildrenList>
+										<SourcePlugin Name="Tone Generator" ID="{F1F30075-2E00-4885-9178-2531BCEBF107}" ShortID="418321832" PluginName="Wwise Tone Generator" CompanyID="0" PluginID="102">
+											<PropertyList>
+												<Property Name="WaveType" Type="int32" Value="5"/>
+											</PropertyList>
+											<Language>SFX</Language>
+										</SourcePlugin>
+									</ChildrenList>
+									<ObjectLists>
+										<ObjectList Name="Effects">
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{0FD911DC-B48C-4525-A242-1994EE8D641E}" ShortID="970063978">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Parametric EQ (Custom)" ID="{C18796B8-F653-4DA5-81E4-D51BA6E7853C}" ShortID="726034291" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																		<PropertyList>
+																			<Property Name="FilterTypeBand1" Type="int32" Value="0"/>
+																			<Property Name="FilterTypeBand2" Type="int32" Value="1"/>
+																			<Property Name="FilterTypeBand3" Type="int32" Value="2"/>
+																			<Property Name="FrequencyBand1" Type="Real32" Value="7071"/>
+																			<Property Name="FrequencyBand2" Type="Real32" Value="404"/>
+																			<Property Name="FrequencyBand3" Type="Real32" Value="13421"/>
+																			<Property Name="GainBand1" Type="Real32" Value="0.5"/>
+																			<Property Name="QFactorBand2" Type="Real32" Value="0.5"/>
+																		</PropertyList>
+																		<ObjectLists>
+																			<ObjectList Name="RTPC">
+																				<Reference>
+																					<Local>
+																						<RTPC Name="" ID="{6A490D08-2EC1-40AD-9BC3-3BAA441EE167}" ShortID="149598964">
+																							<PropertyList>
+																								<Property Name="PropertyName" Type="string" Value="FrequencyBand3"/>
+																							</PropertyList>
+																							<ReferenceList>
+																								<Reference Name="ControlInput">
+																									<ObjectRef Name="StaticModulator" ID="{8DFF5C99-7633-4B72-87D5-8950E9E649B9}" WorkUnitID="{D353423D-DCD9-4686-A4FC-8EB50E13485D}"/>
+																								</Reference>
+																								<Reference Name="Curve">
+																									<Custom>
+																										<Curve Name="" ID="{6A29A936-9FB3-4833-90A9-86054DB9646B}">
+																											<PropertyList>
+																												<Property Name="Flags" Type="int32" Value="5"/>
+																											</PropertyList>
+																											<PointList>
+																												<Point>
+																													<XPos>0</XPos>
+																													<YPos>9441.04534</YPos>
+																													<Flags>21</Flags>
+																												</Point>
+																												<Point>
+																													<XPos>1</XPos>
+																													<YPos>13467.76176</YPos>
+																													<Flags>53</Flags>
+																												</Point>
+																											</PointList>
+																										</Curve>
+																									</Custom>
+																								</Reference>
+																							</ReferenceList>
+																						</RTPC>
+																					</Local>
+																				</Reference>
+																			</ObjectList>
+																		</ObjectLists>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+											<Reference>
+												<Local>
+													<EffectSlot Name="" ID="{24E035FE-38C6-4680-BB8F-5CF9863666A7}" ShortID="308522098">
+														<ReferenceList>
+															<Reference Name="Effect">
+																<Custom>
+																	<Effect Name="Peak Limiter (Custom)" ID="{CC6BA83B-6A22-4160-BBBF-EFF09B8BD728}" ShortID="148308487" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																		<PropertyList>
+																			<Property Name="Threshold" Type="Real32" Value="-3"/>
+																		</PropertyList>
+																	</Effect>
+																</Custom>
+															</Reference>
+														</ReferenceList>
+													</EffectSlot>
+												</Local>
+											</Reference>
+										</ObjectList>
+									</ObjectLists>
+									<ActiveSourceList>
+										<ActiveSource Name="Tone Generator" ID="{F1F30075-2E00-4885-9178-2531BCEBF107}" Platform="Linked"/>
+									</ActiveSourceList>
+								</Sound>
+							</ChildrenList>
+							<PositioningInfo>
+								<Panner Name="" ID="{92A9A4F6-BD09-48A4-A92C-24D5C1AF9F94}">
+									<PropertyList>
+										<Property Name="PanX" Type="Real64" Value="19.9324324324325"/>
+										<Property Name="PanY" Type="Real64" Value="39.8550724637681"/>
+										<Property Name="PanZ" Type="Real64" Value="100"/>
+									</PropertyList>
+								</Panner>
+							</PositioningInfo>
+						</BlendContainer>
+						<Sound Name="SandWind" ID="{C3E104A6-145D-4B7A-8BFF-9E51E0FD314D}" ShortID="617952173">
+							<PropertyList>
+								<Property Name="IsLoopingEnabled" Type="bool" Value="True"/>
+								<Property Name="Pitch" Type="int32">
+									<ValueList>
+										<Value>-2400</Value>
+									</ValueList>
+								</Property>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Conversion">
+									<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{69D1A92D-C52B-4D4B-8EB6-099FF9456482}"/>
+								</Reference>
+								<Reference Name="OutputBus">
+									<ObjectRef Name="SFXBus" ID="{020EE0FE-6576-4BFA-8E4D-BB484CDB98A5}" WorkUnitID="{70B9A2FC-EDDC-4D3B-8746-2151C67E8D7E}"/>
+								</Reference>
+							</ReferenceList>
+							<ChildrenList>
+								<SourcePlugin Name="Tone Generator" ID="{2332275E-E2E3-4EAB-B742-6200C2B67820}" ShortID="842885139" PluginName="Wwise Tone Generator" CompanyID="0" PluginID="102">
+									<PropertyList>
+										<Property Name="WaveGain" Type="Real32" Value="-6"/>
+										<Property Name="WaveType" Type="int32" Value="5"/>
+									</PropertyList>
+									<Language>SFX</Language>
+								</SourcePlugin>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{A3ED41EE-DF6D-409E-B214-D53F8630BBA3}" ShortID="447791977">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Parametric EQ (Custom)" ID="{C357B699-6586-4DB9-9D06-68EE2312D0F8}" ShortID="634328507" PluginName="Wwise Parametric EQ" CompanyID="0" PluginID="105" PluginType="3">
+																<PropertyList>
+																	<Property Name="FilterTypeBand1" Type="int32" Value="0"/>
+																	<Property Name="FilterTypeBand2" Type="int32" Value="2"/>
+																	<Property Name="FilterTypeBand3" Type="int32" Value="1"/>
+																	<Property Name="FrequencyBand1" Type="Real32" Value="900"/>
+																	<Property Name="FrequencyBand2" Type="Real32" Value="2148"/>
+																	<Property Name="FrequencyBand3" Type="Real32" Value="900"/>
+																	<Property Name="QFactorBand2" Type="Real32" Value="10"/>
+																</PropertyList>
+																<ObjectLists>
+																	<ObjectList Name="RTPC">
+																		<Reference>
+																			<Local>
+																				<RTPC Name="" ID="{894F8EDC-B735-4619-A6D2-52CCB268457B}" ShortID="874165094">
+																					<PropertyList>
+																						<Property Name="PropertyName" Type="string" Value="FrequencyBand2"/>
+																					</PropertyList>
+																					<ReferenceList>
+																						<Reference Name="ControlInput">
+																							<ObjectRef Name="SandWind" ID="{F29B575D-0AA1-4DC2-815B-D40E01DBD5EA}" WorkUnitID="{D353423D-DCD9-4686-A4FC-8EB50E13485D}"/>
+																						</Reference>
+																						<Reference Name="Curve">
+																							<Custom>
+																								<Curve Name="" ID="{D55339A6-FE01-4A6E-A4E2-36D3E3582293}">
+																									<PropertyList>
+																										<Property Name="Flags" Type="int32" Value="5"/>
+																									</PropertyList>
+																									<PointList>
+																										<Point>
+																											<XPos>0</XPos>
+																											<YPos>1752.11956</YPos>
+																											<Flags>21</Flags>
+																										</Point>
+																										<Point>
+																											<XPos>1</XPos>
+																											<YPos>1000</YPos>
+																											<Flags>53</Flags>
+																										</Point>
+																									</PointList>
+																								</Curve>
+																							</Custom>
+																						</Reference>
+																					</ReferenceList>
+																				</RTPC>
+																			</Local>
+																		</Reference>
+																	</ObjectList>
+																</ObjectLists>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+									<Reference>
+										<Local>
+											<EffectSlot Name="" ID="{C9A952F1-18AA-4353-A800-0A55D611D4AD}" ShortID="944449595">
+												<ReferenceList>
+													<Reference Name="Effect">
+														<Custom>
+															<Effect Name="Peak Limiter (Custom)" ID="{6637CF9C-84DB-4095-99DA-CE2FC6A27010}" ShortID="138582336" PluginName="Wwise Peak Limiter" CompanyID="0" PluginID="110" PluginType="3">
+																<PropertyList>
+																	<Property Name="Ratio" Type="Real32" Value="20"/>
+																	<Property Name="Threshold" Type="Real32" Value="-24"/>
+																</PropertyList>
+															</Effect>
+														</Custom>
+													</Reference>
+												</ReferenceList>
+											</EffectSlot>
+										</Local>
+									</Reference>
+								</ObjectList>
+							</ObjectLists>
+							<ActiveSourceList>
+								<ActiveSource Name="Tone Generator" ID="{2332275E-E2E3-4EAB-B742-6200C2B67820}" Platform="Linked"/>
+							</ActiveSourceList>
+						</Sound>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</AudioObjects>
+</WwiseDocument>

@@ -1,0 +1,505 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D634B770-4D8A-4CC3-A72E-A0794ED74C3A}" SchemaVersion="119">
+	<Events>
+		<WorkUnit Name="SFX_Events" ID="{D634B770-4D8A-4CC3-A72E-A0794ED74C3A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Event Name="Play_DeathScream" ID="{118CEA65-1117-4FF8-89B0-02385045FFF8}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{54D94F20-C1D2-40F3-94A8-09D973325FC8}" ShortID="331827427">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="DeathScream" ID="{ABB03436-E66B-4E65-B83B-A7DA8D3DB6D2}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Folder Name="Weapon Reloads" ID="{B331CCD1-AF95-465D-92F9-EFDCBF47C51E}" ShortID="78405843">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Folder Name="Revolver" ID="{62283AA5-C55E-4989-845B-FF0734E7A751}" ShortID="1025495367">
+							<ChildrenList>
+								<Event Name="Play_ReloadRevolver" ID="{237C8F8C-9541-4BC2-B991-E8B9C1AAFC4E}">
+									<ChildrenList>
+										<Action Name="" ID="{97909784-BD35-4A05-BC20-567779CAF363}" ShortID="388714359">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXReloadMusket" ID="{0B6E40BC-938E-4087-B619-CA932602696A}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ReloadedRevolver" ID="{10169999-AAFA-4B0C-B2CA-458F95E75000}">
+									<ChildrenList>
+										<Action Name="" ID="{31C30945-231F-45FE-846D-2D15F7F92BAB}" ShortID="609346309">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXMusketReloaded" ID="{24CB619C-5121-4D4C-B8EA-55B49389CFE6}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Rifle" ID="{451ECDDD-F5A7-40CE-902B-24F01843A769}" ShortID="588017452">
+							<ChildrenList>
+								<Event Name="Play_ReloadedRifle" ID="{CE38542B-C24C-4641-92DC-2861BC168241}">
+									<ChildrenList>
+										<Action Name="" ID="{47B66740-D9E1-4A7E-9ECB-39D7AF436128}" ShortID="418517497">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXRifleReloaded" ID="{139B4E07-912E-4B7E-8BAA-A58D017803A6}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ReloadRifle" ID="{093B8FBB-13A6-48EE-BE6E-43D474215A62}">
+									<ChildrenList>
+										<Action Name="" ID="{EFB6053E-8BD6-41B4-828E-B4A372DA515F}" ShortID="594697992">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXReloadRifle" ID="{45AEAAFE-D2D8-4036-B302-A953BBFE049D}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Shotgun" ID="{9B13297F-AE08-4E2E-AD62-47AF1A6A6206}" ShortID="120693474">
+							<ChildrenList>
+								<Event Name="Play_ReloadShotgun" ID="{B59E85D5-D8A1-440C-ABA2-959B5D91648E}">
+									<ChildrenList>
+										<Action Name="" ID="{9D27F727-5EC4-4E10-AF37-E56B85D553F2}" ShortID="809167192">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="ReloadShotgun" ID="{D6FB98DE-B658-405D-95C5-2BA9C21670B2}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ReloadedShotgun" ID="{30D943E3-B036-49EE-9C46-632FBAD8635F}">
+									<ChildrenList>
+										<Action Name="" ID="{5CF1B8A6-00C6-4505-BFD5-84BFE8145F04}" ShortID="707431193">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXShotgunReloaded" ID="{051E91BF-8402-4078-B9A4-7EBCCF35B843}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Weapon Shots" ID="{C2AD6F24-88D2-4A94-952A-538D96B495CA}" ShortID="163291327">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="2"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Play_DefaultShot" ID="{3D522881-9FEC-4707-99A9-1D450E86BF8E}">
+							<ChildrenList>
+								<Action Name="" ID="{75A56F72-9C74-4D65-B433-73671902CB20}" ShortID="145126854">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXDefaultShot" ID="{6146933D-B763-4313-AA01-C595B4E13B72}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_RifleShot" ID="{15101D4D-7254-4DF3-BD4A-61536595B832}">
+							<ChildrenList>
+								<Action Name="" ID="{9E44D8BA-D1D5-49A0-952A-CB6B3C0C08EB}" ShortID="549803778">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="RifleShot" ID="{57308BF8-9586-4161-9614-FF01A510929F}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_RevolverShot" ID="{45BC682A-8EB7-4C64-8400-A54BDF013A22}">
+							<ChildrenList>
+								<Action Name="" ID="{557CE96A-674D-4D96-91D5-FF634DA3A454}" ShortID="887704503">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="RevolverShot" ID="{DA7BCBAF-39B5-4012-866B-D51FF38E2930}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_ShotgunShot" ID="{F3F2E278-9BBB-4C64-8E89-BDAE84C3F2E1}">
+							<ChildrenList>
+								<Action Name="" ID="{EF8CA9E7-8E9D-46AA-8A6E-E8BC037BA992}" ShortID="863658169">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="ShotgunShot" ID="{FC57F7C9-BA4C-4FCB-9B84-66B8639EEAAA}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_EnemyShot" ID="{15D6CE4D-E740-4B65-A2E5-385B89A1009E}">
+							<ChildrenList>
+								<Action Name="" ID="{3109641B-B137-4631-83FB-89B1D1123A91}" ShortID="674976591">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXEnemyShot" ID="{A8D0191F-EAD4-49ED-B279-DE0C9AD6544E}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Wagon Related" ID="{F51082C3-5701-450E-B696-C6056AE5E145}" ShortID="527208780">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="20"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Play_WagonHit" ID="{A4F32768-3EE1-4576-ADC9-0CBAB43CA454}">
+							<ChildrenList>
+								<Action Name="" ID="{29A267A9-E8D0-4DA2-B5CA-ABC034AA0DA1}" ShortID="349576847">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="WagonHits" ID="{6A4E4AFD-430E-4BE9-A13A-64D5AF534334}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Folder Name="Gold Wagon" ID="{771B4833-14DB-4F15-9F2B-9E503E18247B}" ShortID="915908575">
+							<ChildrenList>
+								<Event Name="Play_Coin" ID="{14C41FFB-8A71-4FC8-B3E7-6E7D1150B513}">
+									<ChildrenList>
+										<Action Name="" ID="{EBED528D-85D1-422A-BD1A-E1011803F870}" ShortID="783488008">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXCoinGain1" ID="{43E22474-1A56-4166-BB20-0279546E4410}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Locomotive Related" ID="{13EA42AC-71C1-49ED-B67A-BE67C35EBAB4}" ShortID="415568038">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="24"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Folder Name="Explosion" ID="{2A1D8353-6BC7-4009-8EC0-1EFB2AF634D1}" ShortID="860677647">
+							<ChildrenList>
+								<Event Name="Play_ExplosionBoom" ID="{CF9AAB62-CB2B-45AB-8FBF-25253EB047D0}">
+									<ChildrenList>
+										<Action Name="" ID="{E9F211E0-F50B-47AC-BDE0-2DB64ADE1F91}" ShortID="814141389">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXExplosionBoom" ID="{EB976205-686A-4746-98C0-46B4907DF7F8}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ExplosionBuildUp" ID="{6B3C42AB-BCD2-476E-A46F-E3CE55794EE5}">
+									<ChildrenList>
+										<Action Name="" ID="{7479B446-FC68-4C37-AC19-22A3A8090E99}" ShortID="5504948">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXExplosionBuildUp" ID="{9DF962CB-5334-43A0-8EE9-8CF535A87B36}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Folder Name="Shield" ID="{F97023C2-8919-46C5-BC9F-5C7E87CFB2B7}" ShortID="686865043">
+							<ChildrenList>
+								<Event Name="Play_ShieldHit" ID="{55A52FB9-7750-4FC7-B873-DF85147031D4}">
+									<ChildrenList>
+										<Action Name="" ID="{58D593F6-4FFE-4B66-9C64-AF18FDC455B8}" ShortID="855849882">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXShieldHit" ID="{45E9EB5C-A80D-4FA4-9884-8135131B68F1}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ShieldBreak" ID="{A64E5D6B-FEC3-4A8A-9EB6-F300636E8E94}">
+									<ChildrenList>
+										<Action Name="" ID="{EFB5F0EB-0F57-4DEC-9668-D237FFD0E667}" ShortID="133808209">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXShieldBreak" ID="{B71FEB92-27F4-4728-897E-3EC7A3D137EA}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Play_ShieldRecharge" ID="{CA7C4278-FADC-4CD4-A1C3-F1B8377D575C}">
+									<ChildrenList>
+										<Action Name="" ID="{94D33854-0C26-4DC2-9E95-5C4EFB917127}" ShortID="504018174">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXShieldRecharge" ID="{E49CAE45-BF0A-4F19-BA9A-C212A5CE07BA}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Event Name="Play_LocomotiveHit" ID="{D094C9E4-3266-4732-A13B-B317AAD2F328}">
+							<ChildrenList>
+								<Action Name="" ID="{6F97610E-B81B-41DC-AFB7-752C85DE89FF}" ShortID="378561734">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXLocomotiveHit" ID="{B6478BF2-F569-4404-A4C5-107257E18318}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_Chimney" ID="{08A54DF7-5026-4AC7-B9F6-4AD6F8ACDC92}">
+							<ChildrenList>
+								<Action Name="" ID="{A7D886C9-7D18-4BBF-834A-2FCB70B2AA5A}" ShortID="132805236">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Chimney" ID="{2E24C84B-9275-41A3-B5D9-11DAAB3F1403}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Folder Name="Fuel Recharge" ID="{107C4BD7-A08B-4906-9AA9-D04CA7FBC1DC}" ShortID="769795659">
+							<ChildrenList>
+								<Event Name="Play_SFXVaultOpening" ID="{4F9128ED-24DB-4D15-ACFC-3D5C7D99744C}">
+									<ChildrenList>
+										<Action Name="" ID="{9B09C5A5-33C9-4F7D-B22E-E870993FEE70}" ShortID="622650503">
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="SFXVaultOpening" ID="{C4489C8D-AB42-4DF2-B071-41D148604C3E}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+						<Event Name="Play_LowFuel" ID="{A68C77C3-E3F4-4ADA-B6D5-2FFADD2A2A14}">
+							<ChildrenList>
+								<Action Name="" ID="{ADC492AA-12C8-46AA-AEE1-945C05AEC160}" ShortID="816691480">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="LowFuel" ID="{6916FC75-F86D-4418-B2B1-35EDF1A26C33}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Legacy Related" ID="{512CB0C4-AB77-4E6B-B3F7-5A60FFB0E29E}" ShortID="74663305">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="15"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Play_LegacyUnlockedMusic" ID="{0D02328B-047B-4427-BD80-1BCBA3DA1F6A}">
+							<ChildrenList>
+								<Action Name="" ID="{BE1BF239-6EF7-453F-83C5-3499BD225598}" ShortID="944133759">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXLegacyUnlocked" ID="{5A14BBD7-11A9-4EB7-B79E-1FAA74ECE2EF}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="UI" ID="{E734BD2C-C956-4271-92A3-D74E59E943BE}" ShortID="471285639">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="5"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Play_ButtonHover" ID="{E6DB0625-94FF-491D-8054-3DECFF0D6A90}">
+							<ChildrenList>
+								<Action Name="" ID="{AC83B570-54C5-4F19-BDBA-B61E7A7F4626}" ShortID="954848962">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXButtonHover" ID="{C84318C6-E498-4A87-8307-D20B75E68D1C}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_ButtonPressed" ID="{33B79846-8EEB-4620-9CC2-61A7B2D40122}">
+							<ChildrenList>
+								<Action Name="" ID="{6717F008-8A43-48EF-9AC6-B89E779F63AF}" ShortID="891755077">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXButtonPressed" ID="{ADF42CE2-D18B-40D8-9EBF-CCF58C1D991C}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_WagonMoved" ID="{AD8E81E4-6A64-4FA6-9879-844CE1E22F04}">
+							<ChildrenList>
+								<Action Name="" ID="{ED501308-1871-4AF2-8328-005177019FC2}" ShortID="411943268">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXWagonMoved" ID="{0FC0DE73-245D-4C99-97E2-818F1945EED6}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_ItemPurchase" ID="{71AD112C-A398-4806-B043-870FFEBD70BE}">
+							<ChildrenList>
+								<Action Name="" ID="{1C560181-5772-49DC-8310-6AE6C26A6694}" ShortID="58411801">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXItemPurchase" ID="{F7257C41-648F-4FF7-9825-6BD8ACD5C1A9}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_WagonDisappear" ID="{8DCA5106-5A41-4956-BA64-1397ED26E400}">
+							<ChildrenList>
+								<Action Name="" ID="{0C377C21-EB3D-4E6A-B241-5C9FF17A3B2D}" ShortID="426581554">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXWagonDisappear" ID="{E17D5079-DA83-4211-8BB9-811F6535D459}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_WagonAppear" ID="{D9453764-0C03-4894-8B48-095797DE3067}">
+							<ChildrenList>
+								<Action Name="" ID="{C7816DA1-4157-4EE6-934E-450E25D1C4F8}" ShortID="926529422">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXWagonAppear" ID="{EF5F1553-8945-484B-AAD5-FFBD4C39F2D6}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_CardFlipRandom" ID="{A33A2C2C-D3C5-4AC5-A102-C9F2CBC2B7D7}">
+							<ChildrenList>
+								<Action Name="" ID="{33BF93B6-3300-432B-A8B5-E5AA8A2AF94C}" ShortID="659001558">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="CardFlipRandom" ID="{A917DF3D-2350-4DCF-8714-B662E8FAC09B}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Arrival Bell" ID="{743FD0E6-2FD2-4237-954C-828E30E98112}" ShortID="296260348">
+					<ChildrenList>
+						<Event Name="Play_ArrivalBell" ID="{617B081B-9C81-4D31-B53B-B741CEB4177D}">
+							<ChildrenList>
+								<Action Name="" ID="{8A9472C2-6DCE-4E0E-9AD4-FE09FAD4E97A}" ShortID="671940698">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SFXArrival" ID="{FECBD692-6FD3-4B76-BD5D-EBC9AB2C2F9A}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Player" ID="{1FA93B71-7E17-40F7-B57C-2B2AD4414488}" ShortID="307600155">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="26"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Play_Steps" ID="{98B22D45-2BEE-4182-99D6-1FF7121C5A02}">
+							<ChildrenList>
+								<Action Name="" ID="{A040F331-25BC-4076-B543-901AB094433E}" ShortID="989336713">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Steps" ID="{DA01DF82-5B9B-43BD-9D1F-B96A98F99E21}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Folder Name="Environment" ID="{668EC6C7-DAB7-46B0-9177-A18373156D2B}" ShortID="630083063">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="16"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<Event Name="Play_WeaponStoreRadioMusic" ID="{80027795-331E-4C77-841B-4D818AFDE9B5}">
+							<ChildrenList>
+								<Action Name="" ID="{CB772BA1-6AE0-400D-9439-5114F011A930}" ShortID="110060947">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="WeaponStoreRadioMusic" ID="{893789B5-4C5E-4109-B587-5055B2A0D590}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Play_SandWind" ID="{BD7B1080-843B-4BA4-9808-F8719A541CCB}">
+							<ChildrenList>
+								<Action Name="" ID="{49288A3C-E6EC-47CA-8BDA-8EB0227FA144}" ShortID="1039488842">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="SandWind" ID="{C3E104A6-145D-4B7A-8BFF-9E51E0FD314D}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+					</ChildrenList>
+				</Folder>
+				<Event Name="TestEvent" ID="{27DC011F-50D4-4981-9D58-D038E6737095}">
+					<ChildrenList>
+						<Action Name="" ID="{D7C843A0-02C5-490A-A11F-095F8B15ACBF}" ShortID="23562996">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="LowFuel" ID="{6916FC75-F86D-4418-B2B1-35EDF1A26C33}" WorkUnitID="{9DBECBE9-C91B-4667-9238-C90962E6269D}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

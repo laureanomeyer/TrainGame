@@ -54,6 +54,7 @@ public class WeaponCardAnimations : MonoBehaviour, IPointerDownHandler, IPointer
         seq.AppendCallback(() => SetSide(!isFrontShowing));
         seq.Append(card.transform.DORotate(new Vector3(0f, endY, 0f), animHalfTime));
         seq.OnComplete(() => canInteract = true);
+        AudioManager.Instance.Play("SFXCardFlipRandom");
     }
 
     private void SetSide(bool showFront)

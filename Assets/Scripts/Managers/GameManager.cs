@@ -31,6 +31,11 @@ public class GameManager : MonoBehaviour
     [SerializeField] private AK.Wwise.State shopState;
 
     [SerializeField] private AK.Wwise.Bank musicBank;
+    [SerializeField] private AK.Wwise.Bank uiBank;
+
+    [SerializeField] private AK.Wwise.Switch woodFootsteps;
+    [SerializeField] private AK.Wwise.Switch metalFootsteps;
+
 
     private bool musicStarted = false;
     public RunResult LastRunResult { get; private set; } = RunResult.None;
@@ -82,12 +87,15 @@ public class GameManager : MonoBehaviour
 
         Cursor.SetCursor( cursorTexture, hotSpot, CursorMode.ForceSoftware );
         musicBank.Load();
+        uiBank.Load();
 
     }
-    
+
     private void Start()
     {
         musicBank.Load();
+        uiBank.Load();
+
 
         Debug.Log("MusicBank Load ejecutado");
 

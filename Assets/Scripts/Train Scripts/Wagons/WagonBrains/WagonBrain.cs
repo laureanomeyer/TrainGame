@@ -65,7 +65,7 @@ public class WagonBrain : MonoBehaviour, IDamagable, IWagon
     public GameObject WagonNormal;
     public GameObject[] WagonsDestroyed;
 
-    [Tooltip("Opcional. Si está asignado, el vagón roto se instancia como hijo de este transform (posición/escala). Si está vacío, usa el root como antes.")]
+    [Tooltip("Opcional. Si estï¿½ asignado, el vagï¿½n roto se instancia como hijo de este transform (posiciï¿½n/escala). Si estï¿½ vacï¿½o, usa el root como antes.")]
     [SerializeField] private Transform destroyedAnchor;
 
     private GameObject wagonDestroyReference;
@@ -186,7 +186,7 @@ public class WagonBrain : MonoBehaviour, IDamagable, IWagon
 
         hpController.TakeDamage(damageAmount);
         isOnScreen = CameraView.IsInsideCamera(transform.position, Cam);
-        AudioManager.Instance.PlayOnScreen($"SFXWagonHit{UnityEngine.Random.Range(1, 5)}", isOnScreen);
+        AudioManager.Instance.PlayOnScreen($"SFXWagonHit", isOnScreen);
 
         currentHp = hpController.CurrentHp;
 
