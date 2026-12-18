@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{A8ADED0C-36DA-41FB-BA62-BCE92AAA3528}" SchemaVersion="119">
+	<Events>
+		<WorkUnit Name="OST_Events" ID="{A8ADED0C-36DA-41FB-BA62-BCE92AAA3528}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="9"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Event Name="Play_GameStates" ID="{DCB209F1-31AC-484B-8997-0CF0029A5966}">
+					<ChildrenList>
+						<Action Name="" ID="{68ABD9E1-64D2-4154-A34F-F87C18F44976}" ShortID="551015136">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="GameStates" ID="{ED5698D7-E7BC-4258-B2E6-2C429127F499}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Stop_MusicEvent" ID="{BBC775F5-F361-461C-B8A4-B06C12C1D061}">
+					<ChildrenList>
+						<Action Name="" ID="{F179DB01-29A7-4F97-BB79-AA5E9ECC45D0}" ShortID="837879522">
+							<PropertyList>
+								<Property Name="ActionType" Type="int16" Value="2"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="GameStates" ID="{ED5698D7-E7BC-4258-B2E6-2C429127F499}" WorkUnitID="{C33E7597-1550-47E7-8F0B-B99214DED212}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

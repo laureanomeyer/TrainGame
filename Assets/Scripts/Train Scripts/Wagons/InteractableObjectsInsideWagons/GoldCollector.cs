@@ -54,7 +54,7 @@ public class GoldCollector
 
     public void CollectGold(OnGoldEarnedEvent goldEvent)
     {
-        AudioManager.Instance.Play($"SFXCoinGain{UnityEngine.Random.Range(1, 3)}");
+        AudioManager.Instance.Play($"SFXCoinGain");
 
         //wagonHP.IsBroken == false
         if (wagonHP.CurrentHp > 0)

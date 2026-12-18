@@ -22,6 +22,22 @@ public class GameManager : MonoBehaviour
     [SerializeField] private Texture2D cursorTexture;
     [SerializeField] private Vector2 hotSpot;
 
+    [Header("Wwise Music")]
+    [SerializeField] private AK.Wwise.Event playMusicEvent;
+    [SerializeField] private AK.Wwise.Event stopMusicEvent;
+
+    [SerializeField] private AK.Wwise.State menuState;
+    [SerializeField] private AK.Wwise.State gameplayState;
+    [SerializeField] private AK.Wwise.State shopState;
+
+    [SerializeField] private AK.Wwise.Bank musicBank;
+    [SerializeField] private AK.Wwise.Bank uiBank;
+
+    [SerializeField] private AK.Wwise.Switch woodFootsteps;
+    [SerializeField] private AK.Wwise.Switch metalFootsteps;
+
+
+    private bool musicStarted = false;
     public RunResult LastRunResult { get; private set; } = RunResult.None;
     public GameState CurrentState { get; private set; }
     public GameSession Session { get; private set; }
@@ -70,6 +86,28 @@ public class GameManager : MonoBehaviour
         EventBus.Subscribe<OnShowCursorEvent>(ChangeCursorEvent);
 
         Cursor.SetCursor( cursorTexture, hotSpot, CursorMode.ForceSoftware );
+        musicBank.Load();
+        uiBank.Load();
+
+    }
+
+    private void Start()
+    {
+        musicBank.Load();
+        uiBank.Load();
+
+
+        Debug.Log("MusicBank Load ejecutado");
+
+        UpdateMusicState();
+
+        Debug.Log($"Current State: {CurrentState}");
+
+        uint playingId = playMusicEvent.Post(gameObject);
+
+        Debug.Log($"Play_GameStates Playing ID: {playingId}");
+
+        musicStarted = playingId != 0;
     }
     private void OnDestroy()
     {
@@ -108,6 +146,21 @@ public class GameManager : MonoBehaviour
     public void EnterTransitionState()
     {
         CurrentState = GameState.Transition;
+    }
+    private void UpdateMusicState()
+    {
+        if (CurrentState == GameState.Gameplay || CurrentState == GameState.Tutorial)
+        {
+            gameplayState.SetValue();
+        }
+        else if (IsInShop)
+        {
+            shopState.SetValue();
+        }
+        else if (CurrentState == GameState.Menu)
+        {
+            menuState.SetValue();
+        }
     }
 
     public void SkipRun()
@@ -254,10 +307,24 @@ public class GameManager : MonoBehaviour
         isChangingScene = false;
         CurrentState = stateAfterTransition;
 
-        if (IsInCombat) MusicManager.Instance.SetGameplayMusic();
-        else if (IsInShop) MusicManager.Instance.SetStoreMusic();
-        else if (CurrentState == GameState.Cinematic) MusicManager.Instance.Stop();
-        else MusicManager.Instance.SetMenuMusic();
+    if (CurrentState == GameState.Cinematic)
+    {
+        if (musicStarted)
+        {
+            stopMusicEvent.Post(gameObject);
+            musicStarted = false;
+        }
+    }
+    else
+    {
+        UpdateMusicState();
+
+        if (!musicStarted)
+        {
+            playMusicEvent.Post(gameObject);
+            musicStarted = true;
+        }
+    }
 
         currentCursor = newSceneCursor;
     }

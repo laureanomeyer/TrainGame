@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D353423D-DCD9-4686-A4FC-8EB50E13485D}" SchemaVersion="119">
+	<Modulators>
+		<WorkUnit Name="Default Work Unit" ID="{D353423D-DCD9-4686-A4FC-8EB50E13485D}" PersistMode="Standalone">
+			<ChildrenList>
+				<ModulatorLfo Name="StaticModulator" ID="{8DFF5C99-7633-4B72-87D5-8950E9E649B9}" ShortID="174455040">
+					<PropertyList>
+						<Property Name="LfoDepth" Type="Real64">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{7448AD51-B0BB-46AD-80B0-B9DF8ADF5982}"/>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+				</ModulatorLfo>
+				<ModulatorLfo Name="SandWind" ID="{F29B575D-0AA1-4DC2-815B-D40E01DBD5EA}" ShortID="409630517">
+					<PropertyList>
+						<Property Name="LfoAttack" Type="Real64" Value="3.37"/>
+						<Property Name="LfoDepth" Type="Real64" Value="75"/>
+						<Property Name="LfoFrequency" Type="Real64" Value="0.2">
+							<ModifierList>
+								<ModifierInfo>
+									<Modifier Name="" ID="{38B9063B-0CFE-4031-BDEE-FE7372FD4259}">
+										<PropertyList>
+											<Property Name="Enabled" Type="bool" Value="True"/>
+											<Property Name="Max" Type="Real64" Value="0.1"/>
+											<Property Name="Min" Type="Real64" Value="-0.1"/>
+										</PropertyList>
+									</Modifier>
+								</ModifierInfo>
+							</ModifierList>
+						</Property>
+					</PropertyList>
+				</ModulatorLfo>
+			</ChildrenList>
+		</WorkUnit>
+	</Modulators>
+</WwiseDocument>

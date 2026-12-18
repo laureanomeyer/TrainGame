@@ -41,8 +41,15 @@ public class Enemy : MonoBehaviour
     [Header("UI")]
     [SerializeField] private EnemyUIHpBar healthBar;
     [SerializeField] private GameObject buffParticles;
-
     [SerializeField] private EnemyMovementSO deadMovement, endMovement;
+
+    [Header("Sounds")]
+    [SerializeField] public AK.Wwise.Event deathSound;
+    [SerializeField] public AK.Wwise.Event ShotSound;
+
+    
+    
+    [Header("Debugs")]
     public EnemyWeapon Weapon ;
     BoxCollider boxCollider;
     public string TargetWagonName;
@@ -483,10 +490,12 @@ public class Enemy : MonoBehaviour
         EventBus.Publish(new OnEnemyKilledEvent());
         StartCoroutine(ReturnAfterDeathAnimation()); //termina animacion y empieza a perder
     }
-    void PlayDeathSound()
+    private void PlayDeathSound()
     {
-        int soundNumber = Random.Range(1, 1001) == 1000 ? 4 : Random.Range(1, 4);
-        AudioManager.Instance.PlayOnScreen($"SFXDeathScream{soundNumber}", CameraView.IsInsideCamera(transform.position, Cam));
+        if (!CameraView.IsInsideCamera(transform.position, Cam))
+            return;
+
+        deathSound.Post(gameObject);
     }
     public void Despawn()
     {

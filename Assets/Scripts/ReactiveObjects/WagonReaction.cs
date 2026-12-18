@@ -10,7 +10,7 @@ public class WagonReaction : MonoBehaviour, IReactiveObject
     }
     public void OnDamage()
     {
-        AudioManager.Instance.Play("SFXWagonHit1");
+        AudioManager.Instance.Play("SFXWagonHit");
         animator.SetTrigger("Damage");
     }
 }

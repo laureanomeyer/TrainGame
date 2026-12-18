@@ -42,6 +42,8 @@ public class UIPlayerManager : MonoBehaviour
     private float lerpedFuel = 1f;
     private float lerpedCapacity = 1f;
     private float lerpedGoldCapacity = 1f;
+    private bool bellPlayed;
+    private bool lowFuelSoundPlayed;
 
     private void Start()
     {
@@ -50,11 +52,14 @@ public class UIPlayerManager : MonoBehaviour
         if (lowFuel != null)
             lowFuel.SetActive(false);
         if (bellImage) bellImage.SetActive(false);
+        bellPlayed = false;
+        lowFuelSoundPlayed = false;
         SetLevelText();
         inventory = player.Inventory;
 
         ForceUpdateCapacityUi();
         ForceUpdateShieldUI();
+
     }
     private void OnEnable()
     {
@@ -122,16 +127,47 @@ public class UIPlayerManager : MonoBehaviour
         }
     }
 
+    [SerializeField] private AK.Wwise.RTPC lowFuelVolume;
+
     void UpdateFuelUI()
     {
         bool isLow = fuel.CurrentFuel < fuel.FuelMaxCapaciy / 3;
-        if (animator != null) animator.SetBool("FuelLow", isLow);
-        if (lowFuel != null) lowFuel.SetActive(isLow);
 
-        var currentFuel = fuel.CurrentFuel / fuel.FuelMaxCapaciy;
-        lerpedFuel = Mathf.MoveTowards(lerpedFuel, currentFuel, Time.deltaTime);
+        // Animación y aviso visual
+        if (animator != null)
+            animator.SetBool("FuelLow", isLow);
 
-        fuelIndicator.transform.rotation = Quaternion.Euler(0, 0, Mathf.Lerp(80, -80, lerpedFuel));
+        if (lowFuel != null)
+            lowFuel.SetActive(isLow);
+
+        // Reproducir sonido una sola vez al entrar en Low Fuel
+        if (isLow && !lowFuelSoundPlayed)
+        {
+            lowFuelSoundPlayed = true;
+            AudioManager.Instance.Play("SFXLowFuel");
+        }
+        else if (!isLow)
+        {
+            lowFuelSoundPlayed = false;
+        }
+
+        // Actualizar indicador de combustible
+        float currentFuel = fuel.CurrentFuel / fuel.FuelMaxCapaciy;
+
+        lerpedFuel = Mathf.MoveTowards(
+            lerpedFuel,
+            currentFuel,
+            Time.deltaTime
+        );
+
+        fuelIndicator.transform.rotation = Quaternion.Euler(
+            0,
+            0,
+            Mathf.Lerp(80, -80, lerpedFuel)
+        );
+
+        // Actualizar RTPC de Wwise (invertido)
+        lowFuelVolume.SetGlobalValue((1f - currentFuel) * 100f);
     }
 
     void UpdateShieldUI()
@@ -223,7 +259,14 @@ public class UIPlayerManager : MonoBehaviour
             runProgressFill.fillAmount = progress;
         }
 
-        bellImage.SetActive(progress >= 0.75f);
+        bool bellReached = progress >= 0.75f;
+        bellImage.SetActive(bellReached);
+
+        if (bellReached && !bellPlayed)
+        {
+            bellPlayed = true;
+            AudioManager.Instance.Play("SFXBell");
+        }
     }
 
     void SetLevelText()

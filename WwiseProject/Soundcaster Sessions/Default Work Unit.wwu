@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D1524390-7DD1-4909-A91C-724103D37D19}" SchemaVersion="119">
+	<SoundcasterSessions>
+		<WorkUnit Name="Default Work Unit" ID="{D1524390-7DD1-4909-A91C-724103D37D19}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundcasterSession Name="New Soundcaster Session" ID="{EC746ACC-D641-4F52-9522-406BDBAB5BD7}">
+					<ModuleList>
+						<Module>
+							<ObjectRef Name="Play_GameStates" ID="{DCB209F1-31AC-484B-8997-0CF0029A5966}" WorkUnitID="{A8ADED0C-36DA-41FB-BA62-BCE92AAA3528}"/>
+							<Position X="0" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Stop_MusicEvent" ID="{BBC775F5-F361-461C-B8A4-B06C12C1D061}" WorkUnitID="{A8ADED0C-36DA-41FB-BA62-BCE92AAA3528}"/>
+							<Position X="0" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_WeaponStoreRadioMusic" ID="{80027795-331E-4C77-841B-4D818AFDE9B5}" WorkUnitID="{D634B770-4D8A-4CC3-A72E-A0794ED74C3A}"/>
+							<Position X="1" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_SandWind" ID="{BD7B1080-843B-4BA4-9808-F8719A541CCB}" WorkUnitID="{D634B770-4D8A-4CC3-A72E-A0794ED74C3A}"/>
+							<Position X="1" Y="1"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_Steps" ID="{98B22D45-2BEE-4182-99D6-1FF7121C5A02}" WorkUnitID="{D634B770-4D8A-4CC3-A72E-A0794ED74C3A}"/>
+							<Position X="2" Y="0"/>
+						</Module>
+						<Module>
+							<ObjectRef Name="Play_LegacyUnlockedMusic" ID="{0D02328B-047B-4427-BD80-1BCBA3DA1F6A}" WorkUnitID="{D634B770-4D8A-4CC3-A72E-A0794ED74C3A}"/>
+							<Position X="3" Y="0"/>
+						</Module>
+					</ModuleList>
+					<RTPCValueList ShowAll="true">
+						<RTPCValue>
+							<GameParameterRef Name="MasterBus_Volume" ID="{8D286471-3667-430D-87B4-725684386D1D}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="LowFuelVolume" ID="{51D7C67B-528A-47E8-8164-A1192616E17A}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="OSTBus_Volume" ID="{8C799381-09E7-487E-B616-1A350ABE8D6A}"/>
+							<Value>100</Value>
+						</RTPCValue>
+						<RTPCValue>
+							<GameParameterRef Name="SFXBus_Volume" ID="{26FF364A-F802-4B69-815F-5B1E1080B4DC}"/>
+							<Value>100</Value>
+						</RTPCValue>
+					</RTPCValueList>
+					<CurrentStateList ShowAll="true">
+						<CurrentStateRef Name="MainMenu" ID="{BF1B41F7-1571-45BB-AE2F-6D484432908F}"/>
+					</CurrentStateList>
+					<CurrentSwitchList ShowAll="true">
+						<CurrentSwitchRef Name="Wood" ID="{1492D294-EA1F-47CF-B2F5-2C7C5CFDBFB2}"/>
+					</CurrentSwitchList>
+				</SoundcasterSession>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundcasterSessions>
+</WwiseDocument>

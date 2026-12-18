@@ -1,3 +1,4 @@
+using UnityEngine.SceneManagement;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
@@ -38,6 +39,14 @@ public class PlayerBrain : MonoBehaviour
     private bool canRepair = true;
     [SerializeField] private bool higherLevelFrozen = false;
 
+    [Header("Footsteps")]
+    [SerializeField] private AK.Wwise.Switch woodFootsteps;
+    [SerializeField] private AK.Wwise.Switch metalFootsteps;
+    [SerializeField] private float footstepInterval = 0.4f;
+    [SerializeField] private float minFootstepSpeed = 0.1f;
+
+    private float footstepTimer;
+
     public PlayerInventory Inventory => inventory;
     public PlayerMovementController MovementController => playerMovementController;
     public InteractionUIManager InteractionUIManager => interactionUIManager;
@@ -77,6 +86,20 @@ public class PlayerBrain : MonoBehaviour
         isRepairing = false;
         HideInteract();
     }
+    void Start()
+    {
+        SetFootstepSurface();
+    }
+
+    private void SetFootstepSurface()
+    {
+        string sceneName = SceneManager.GetActiveScene().name;
+
+        if (sceneName == "Shop")
+            woodFootsteps.SetValue(gameObject);
+        else if (sceneName == "IsInCombat")
+            metalFootsteps.SetValue(gameObject);
+    }
 
     private void OnDestroy()
     {
@@ -99,8 +122,10 @@ public class PlayerBrain : MonoBehaviour
     {
         playerInteractionsController.Update();
 
-        // El arma de mano no se usa mientras está en la torreta
+        // El arma de mano no se usa mientras estï¿½ en la torreta
         if (!isRepairing && canAttack && !IsUsingTurret) playerAttackController.Update();
+
+        UpdateFootsteps();
 
         if (Keyboard.current.f8Key.wasPressedThisFrame)
         {
@@ -111,6 +136,29 @@ public class PlayerBrain : MonoBehaviour
     private void FixedUpdate()
     {
         if (!isRepairing) playerMovementController.FixedUpdate();
+    }
+    private void UpdateFootsteps()
+    {
+        Vector3 horizontalVelocity = Vector3.ProjectOnPlane(
+            rb.linearVelocity,
+            Vector3.up
+        );
+
+        bool isMoving = horizontalVelocity.magnitude > minFootstepSpeed;
+
+        if (!isMoving || isRepairing || IsUsingTurret)
+        {
+            footstepTimer = 0f;
+            return;
+        }
+
+        footstepTimer += Time.deltaTime;
+
+        if (footstepTimer >= footstepInterval)
+        {
+            AudioManager.Instance.Play("SFXFootsteps");
+            footstepTimer = 0f;
+        }
     }
 
     private void OnMove(InputValue value)
@@ -211,14 +259,14 @@ public class PlayerBrain : MonoBehaviour
     }
 
     /// <summary>
-    /// Devuelve movimiento y rotación respetando el freeze del tutorial y el bloqueo de UI.
+    /// Devuelve movimiento y rotaciï¿½n respetando el freeze del tutorial y el bloqueo de UI.
     /// </summary>
     public void TryRegainMovement()
     {
         if (higherLevelFrozen) return;
 
         playerMovementController.SetCanMove(true);
-        playerMovementController.SetCanRotate(canAttack); // si una UI bloqueó el ataque, tampoco rota
+        playerMovementController.SetCanRotate(canAttack); // si una UI bloqueï¿½ el ataque, tampoco rota
     }
 
     public void TryRegainMovementAfterRepairing()

@@ -31,6 +31,7 @@ public class EnemyAttackSO : ScriptableObject
 
             enemy.PlayAttackAnimation();
             enemy.Weapon.Execute(enemy.TargetWagon, enemy.Damage);
+            enemy.ShotSound.Post(enemy.gameObject);
             enemy.ResetAttackCooldown(enemy.Cooldown);
 
         }

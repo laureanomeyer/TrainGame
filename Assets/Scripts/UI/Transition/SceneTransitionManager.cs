@@ -18,7 +18,10 @@ public class SceneTransitionManager : MonoBehaviour
     [SerializeField] private float fadeDuration = 1f;
     [SerializeField] private float textFadeDuration = 1.5f;
     [SerializeField] private float textStayDuration = 1f;
+    [Header("Wwise Scene Banks")]
+    [SerializeField] private SceneBankEntry[] sceneBanks;
 
+    private AK.Wwise.Bank currentSceneBank;
     private bool isTransitioning;
     private Material fadeMaterial;
     private readonly int AlphaId = Shader.PropertyToID("_Alpha");
@@ -42,10 +45,45 @@ public class SceneTransitionManager : MonoBehaviour
         fadeMaterial = new Material(transitionImage.material);
         transitionImage.material = fadeMaterial;
     }
+    private void Start()
+    {
+        string currentScene = SceneManager.GetActiveScene().name;
+        LoadSceneBank(currentScene);
+    }
 
     private void OnDestroy()
     {
         if (fadeMaterial != null) Destroy(fadeMaterial);
+    }
+        private AK.Wwise.Bank GetSceneBank(string sceneName)
+    {
+        foreach (SceneBankEntry entry in sceneBanks)
+        {
+            if (entry.sceneName == sceneName)
+                return entry.bank;
+        }
+
+        return null;
+    }
+
+    private void LoadSceneBank(string sceneName)
+    {
+        AK.Wwise.Bank nextBank = GetSceneBank(sceneName);
+
+        if (currentSceneBank != null &&
+            nextBank != null &&
+            currentSceneBank.Equals(nextBank))
+        {
+            return;
+        }
+
+        // Primero cargar el banco nuevo.
+        nextBank?.Load();
+
+        // Después descargar el anterior.
+        currentSceneBank?.Unload();
+
+        currentSceneBank = nextBank;
     }
 
     public void TransitionToScene(string sceneName, SceneTransitionType transitionType, CursorType newSceneCursor)
@@ -85,6 +123,9 @@ public class SceneTransitionManager : MonoBehaviour
         yield return new WaitForSecondsRealtime(textStayDuration);
 
         yield return FadeText(1f, 0f);
+
+        // Cargar el banco de la escena de destino antes de entrar.
+        LoadSceneBank(sceneName);
 
         AsyncOperation operation = SceneManager.LoadSceneAsync(sceneName);
 
@@ -229,4 +270,11 @@ public class SceneTransitionManager : MonoBehaviour
     }
 
 
+}
+
+[System.Serializable]
+public class SceneBankEntry
+{
+    public string sceneName;
+    public AK.Wwise.Bank bank;
 }
