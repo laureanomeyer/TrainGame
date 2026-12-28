@@ -428,7 +428,7 @@ Transform:
   m_GameObject: {fileID: 105456221}
   serializedVersion: 2
   m_LocalRotation: {x: 0.5811235, y: 0, z: 0, w: 0.8138154}
-  m_LocalPosition: {x: -17.6, y: 48.5, z: -22.39}
+  m_LocalPosition: {x: -18, y: 27.4, z: -9.99}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -619,7 +619,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7431540458986960683, guid: 90bc4566177efe349ae4575c6c9da7f8, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 2.5
+      value: 2.4
       objectReference: {fileID: 0}
     - target: {fileID: 7431540458986960683, guid: 90bc4566177efe349ae4575c6c9da7f8, type: 3}
       propertyPath: m_LocalPosition.z
@@ -675,6 +675,11 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 90bc4566177efe349ae4575c6c9da7f8, type: 3}
+--- !u!4 &244055699 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 4500058361277435289, guid: 90bc4566177efe349ae4575c6c9da7f8, type: 3}
+  m_PrefabInstance: {fileID: 244055698}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &503160660
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2678,18 +2683,18 @@ PrefabInstance:
     - target: {fileID: 2023073811929871970, guid: 4c1076e49a480bd418b42fe83aad6d83, type: 3}
       propertyPath: Target.TrackingTarget
       value: 
-      objectReference: {fileID: 1566428808}
+      objectReference: {fileID: 244055699}
     - target: {fileID: 4794848481454447090, guid: 4c1076e49a480bd418b42fe83aad6d83, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -17.6
+      value: -18
       objectReference: {fileID: 0}
     - target: {fileID: 4794848481454447090, guid: 4c1076e49a480bd418b42fe83aad6d83, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 48.5
+      value: 27.4
       objectReference: {fileID: 0}
     - target: {fileID: 4794848481454447090, guid: 4c1076e49a480bd418b42fe83aad6d83, type: 3}
       propertyPath: m_LocalPosition.z
-      value: -22.39
+      value: -9.99
       objectReference: {fileID: 0}
     - target: {fileID: 4794848481454447090, guid: 4c1076e49a480bd418b42fe83aad6d83, type: 3}
       propertyPath: m_LocalRotation.w
@@ -2721,7 +2726,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 9180980307195809782, guid: 4c1076e49a480bd418b42fe83aad6d83, type: 3}
       propertyPath: m_Name
-      value: CinemachineCamera
+      value: MAIN CAMERA
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -3006,11 +3011,11 @@ PrefabInstance:
 SceneRoots:
   m_ObjectHideFlags: 0
   m_Roots:
+  - {fileID: 3749062024496488840}
   - {fileID: 105456226}
   - {fileID: 1739021200}
   - {fileID: 1848447782}
   - {fileID: 764567920}
-  - {fileID: 3749062024496488840}
   - {fileID: 4802044370767987762}
   - {fileID: 244055698}
   - {fileID: 495518998182846154}

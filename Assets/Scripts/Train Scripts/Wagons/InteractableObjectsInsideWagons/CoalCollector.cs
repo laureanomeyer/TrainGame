@@ -20,7 +20,7 @@ public class CoalCollector
     private TextMeshProUGUI coalDisplayUI;
 
     private float originalFontSize;
-    private float maxFontSize = 16f;
+    private float maxFontSize = 5f;
 
     private float duration = 0.3f;
 
