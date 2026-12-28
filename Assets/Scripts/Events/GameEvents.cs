@@ -2,6 +2,8 @@ using System;
 using System.Collections.Generic;
 using UnityEngine;
 
+public readonly struct OnTrailEnd : IGameEvent {}
+
 public readonly struct OnGoldEarnedEvent : IGameEvent
 {
     public readonly float Amount;
