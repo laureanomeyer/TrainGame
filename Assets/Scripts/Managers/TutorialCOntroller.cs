@@ -73,6 +73,7 @@ public class TutorialController : MonoBehaviour
         EventBus.Unsubscribe<OnTutorialTextRevealStateEvent>(SetTextRevealing);
     }
 
+
     private void Start()
     {
         ApplyMode(PlayerMode.Reading);
@@ -180,12 +181,6 @@ public class TutorialController : MonoBehaviour
             new TutorialStep(PlayerMode.Combat, () =>
             {
             }),
- 
-            // 15 Your gold is not safe
-            new TutorialStep(PlayerMode.Reading),
- 
-            // 16 Unfreeze the player, let them carry the gold
-            new TutorialStep(PlayerMode.Interact, () => goldAmountUi.alpha = 1f),
  
             // 17 Gold ui pops up
             new TutorialStep(PlayerMode.Reading, () =>

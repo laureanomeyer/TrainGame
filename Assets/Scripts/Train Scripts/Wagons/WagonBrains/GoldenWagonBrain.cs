@@ -58,18 +58,23 @@ public class GoldenWagonBrain : WagonBrain
 
     public override void Repair(float repairAmount)
     {
+        if (GameManager.Instance.CurrentState == GameState.Tutorial && hpController.CurrentHp >= hpController.MaxHp - 0.7f)
+        {
+            Debug.Log("PASEEEEEEEE");
+            EventBus.Publish(new OnAdvanceTutorialStep());    
+            EventBus.Publish(new OnShowRepairIconEvent(false));
+            firstRepair = !firstRepair;
+        }
+        else
+        {
+            Debug.Log("Todavia no");
+        }
         HandleBackDoor();
         ChangeBrokenState();
 
         hpController.Repair(repairAmount, Time.deltaTime);
         sequenceController.StopGroup(ParticleGroups.DoorSparks);
 
-        if (GameManager.Instance.CurrentState == GameState.Tutorial && !firstRepair && hpController.CurrentHp == hpController.MaxHp)
-        {
-            EventBus.Publish(new OnAdvanceTutorialStep());    
-            EventBus.Publish(new OnShowRepairIconEvent(false));
-            firstRepair = !firstRepair;
-        }
 
         if (hpWorldUI != null)
         {

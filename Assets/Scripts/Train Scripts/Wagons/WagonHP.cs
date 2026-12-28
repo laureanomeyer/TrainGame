@@ -47,6 +47,7 @@ public class WagonHP : IDamagable
         if (IsBroken && canBreak) return;
 
         currentHp += repairAmount * delta;
+
         currentHp = Mathf.Clamp(currentHp, 0, maxHp);
     }
 

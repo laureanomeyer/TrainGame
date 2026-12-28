@@ -472,7 +472,6 @@ public class Enemy : MonoBehaviour
     {
         if (HealthState == EnemyHealthState.Dead) return;
 
-        Debug.Log("Enemy dead: " + dataName);
         AnalyticsManager.Instance.RegisterEnemyDead(dataName);
 
         ChangeState(EnemyHealthState.Grace);

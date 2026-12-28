@@ -136,7 +136,6 @@ public class WagonBrain : MonoBehaviour, IDamagable, IWagon
             if (this == wagon.Value)
             {
                 indexInTrain = wagon.Index;
-                Debug.Log("Vagon " + this.name + "Encontrado en el tren: " + indexInTrain);
             }
         }
 
@@ -242,7 +241,6 @@ public class WagonBrain : MonoBehaviour, IDamagable, IWagon
     {
 
         this.trainManager = trainManager;
-        Debug.Log("Seteado");
     }
 
     private void OnStatChanged(StatType type, float newValue)

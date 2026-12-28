@@ -18,7 +18,7 @@ public class LocomotiveFuel
     private bool canConsume = true;
     private bool destroyed;
     private bool shieldsActive;
-    private bool shieldFirstDamage;
+    private bool shieldsCanDie;
 
     private float fuelCapacity;
     private float fuelMaxCapacity;
@@ -63,7 +63,7 @@ public class LocomotiveFuel
 
         canConsume = !GameManager.Instance.IsTutorial;
         shieldsActive = !GameManager.Instance.IsTutorial;
-        shieldFirstDamage = !GameManager.Instance.IsTutorial;
+        shieldsCanDie = !GameManager.Instance.IsTutorial;
 
         shieldsRenderer.material.SetFloat("_ShieldVisibility", 0);
     }
@@ -174,15 +174,18 @@ public class LocomotiveFuel
         {
 
             AudioManager.Instance.Play("SFXShieldHit");
-            currentShield -= amount / defense;
+
+            if (shieldsCanDie)
+            {
+                currentShield -= amount / defense;
+            }
+            else
+            {
+                currentShield = Mathf.Clamp(currentShield - amount, maxShield / 5, maxShield);
+            }
+
             timer = 0;
             shieldTakenDamage = true;
-
-            if (!shieldFirstDamage && currentShield <= maxShield / 3)
-            {
-                EventBus.Publish(new OnAdvanceTutorialStep());
-                shieldFirstDamage = true;
-            }
 
             if (currentShield <= 0)
             {
@@ -196,8 +199,6 @@ public class LocomotiveFuel
     {
         if (destroyed) return;
         if (!GameManager.Instance.IsGameplayState) return;
-
-        Debug.Log(currentShield);
 
         if (!shieldsActive)
         {

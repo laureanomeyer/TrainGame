@@ -259,7 +259,9 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 30
+  m_text: '
+
+'
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 6f9c597388d343d4793f7faa06b7e444, type: 2}
   m_sharedMaterial: {fileID: 6936132418541418842, guid: 6f9c597388d343d4793f7faa06b7e444, type: 2}
@@ -1013,6 +1015,7 @@ MonoBehaviour:
   wagonTopMeshFilter: {fileID: 4922087848568009192}
   wagonType: 0
   storageCapacity: 40
+  goldLossPerSecond: 0.5
   currentGoldUI: {fileID: 2262378321072960923}
   goldBox: {fileID: 6163634403516150076}
   goldCoins:
@@ -6676,7 +6679,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GolodenWagonBoxWaypoints
   indicatorOffScreen: {fileID: 8710539770654113804}
-  indicatorOnScreen: {fileID: 313301532235977477}
   repairIndicator: {fileID: 7895770547712328852}
 --- !u!65 &6843619099168014727
 BoxCollider:
