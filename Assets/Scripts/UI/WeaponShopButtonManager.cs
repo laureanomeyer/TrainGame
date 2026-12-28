@@ -7,6 +7,8 @@ public class WeaponShopButtonManager : MonoBehaviour
 {
     [SerializeField] private StoreManager storeManagerRef;
 
+    [SerializeField] public WeaponInStocSO[] allGameWeapons;
+
     [Header("Button from HUD")]
     [SerializeField] public GameObject[] shopButtons;
     private List<IWeaponShopButton> buttons = new List<IWeaponShopButton>();

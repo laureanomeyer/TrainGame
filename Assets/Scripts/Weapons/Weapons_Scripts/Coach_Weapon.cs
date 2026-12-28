@@ -9,7 +9,7 @@ public class Coach_Weapon : MonoBehaviour, IWeapons
     private PlayerAttackController playerAtkReference;
 
     [Header("Weapon data")]
-    [SerializeField] private WeaponDataSO weaponData;
+    [SerializeField] public WeaponDataSO weaponData;
 
     public Transform weaponSpawnPoint;
 

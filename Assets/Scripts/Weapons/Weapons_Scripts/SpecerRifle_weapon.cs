@@ -9,7 +9,7 @@ public class SpecerRifle_Weapon : MonoBehaviour, IWeapons, IWeaponBuffer
     private PlayerAttackController playerAtkReference;
 
     [Header("Weapon data")]
-    [SerializeField] private WeaponDataSO weaponData;
+    [SerializeField] public WeaponDataSO weaponData;
 
     public Transform weaponSpawnPoint;
 

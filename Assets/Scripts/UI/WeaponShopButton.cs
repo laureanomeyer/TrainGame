@@ -142,14 +142,20 @@ public class WeaponShopButton : MonoBehaviour, IWeaponShopButton
         else
         {
             AudioManager.Instance.Play($"SFXItemPurchase");
-            Sprite boughtWeaponSprite = currentCollection[selectedWeapon].WeaponSprite;
+            //Sprite boughtWeaponSprite = currentCollection[selectedWeapon].WeaponSprite;
+            Sprite boughtWeaponSprite = currentWeapon.GetComponent<IWeapons>().WeaponData.weaponSprite;
 
             var sessionConfigRef = ServiceLocator.Get<SessionConfig>();
             string stationName = GameManager.Instance.GetStationNameByLevel(sessionConfigRef.CurrentLevel);
             AnalyticsManager.Instance.RegisterOwnedWeapon(stationName, currentWeapon.name);
 
+            GameObject oldWeapon = playerDataRef.PlayerWeapon;
+
             playerDataRef.ChangeWeaponData(currentWeapon);
             playerReference.ChangeWeapon(currentWeapon);
+
+            currentWeapon = oldWeapon;
+
             EventBus.Publish(new OnWeaponChangedEvent(boughtWeaponSprite));
             DeactivateButton();
 
@@ -224,6 +230,12 @@ public class WeaponShopButton : MonoBehaviour, IWeaponShopButton
             buyButton.interactable = true;
     }
 
+    public void ReactivateButton()
+    {
+        buyButton.interactable = true;
+        priceText.text = "Free";
+    }
+
     public void DeactivateButton()
     {
         buyButton.interactable = false;
@@ -255,10 +267,14 @@ public class WeaponShopButton : MonoBehaviour, IWeaponShopButton
 
     public void MoveOutOfView()
     {
-        StartCoroutine(MoverRoutine());
+        StartCoroutine(MoverOutRoutine());
+    }
+    public void MoveBackToView()
+    {
+        StartCoroutine(MoverBackRoutine());
     }
 
-    private IEnumerator MoverRoutine()
+    private IEnumerator MoverOutRoutine()
     {
         RectTransform rect = (RectTransform)transform;
         Vector2 start = rect.anchoredPosition;
@@ -275,6 +291,37 @@ public class WeaponShopButton : MonoBehaviour, IWeaponShopButton
         }
 
         rect.anchoredPosition = outPosition;
-        gameObject.SetActive(false);
+
+        foreach (WeaponInStocSO item in buttonManager.allGameWeapons)
+        {
+            if(item.Weapon.name == currentWeapon.name)
+            {
+                UpdateInfo(item);
+                break;
+            }
+        }
+
+        MoveBackToView();
+    }
+
+    private IEnumerator MoverBackRoutine()
+    {
+        ReactivateButton();
+
+        RectTransform rect = (RectTransform)transform;
+        Vector2 start = rect.anchoredPosition;
+        Vector2 outPosition = new Vector2(start.x + 2000f, start.y);
+
+        float t = 0f;
+        float duration = 0.4f;
+
+        while (t < 1f)
+        {
+            t += Time.deltaTime / duration;
+            rect.anchoredPosition = Vector2.Lerp(start, outPosition, t);
+            yield return null;
+        }
+
+        rect.anchoredPosition = outPosition;
     }
 }

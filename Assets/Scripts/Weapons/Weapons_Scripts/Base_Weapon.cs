@@ -10,7 +10,7 @@ public class Base_Weapon : MonoBehaviour, IWeapons, IWeaponBuffer
     private PlayerAttackController playerAtkReference;
 
     [Header("Weapon data")]
-    [SerializeField] private WeaponDataSO weaponData;
+    [SerializeField] public WeaponDataSO weaponData;
 
     [Header("Particle Controller")]
     [SerializeField] private ParticleSequenceController sequenceController;
