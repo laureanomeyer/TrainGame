@@ -72,6 +72,7 @@ public class GameManager : MonoBehaviour
         }
 
         PlayerPrefs.SetInt("TutorialCompleted", 0);
+        PlayerPrefs.SetInt("ShopTutorialCompleted", 0);
 
         Instance = this;
         DontDestroyOnLoad(gameObject);

@@ -38,6 +38,9 @@ public class LocomotivesUpgradesButtonController : MonoBehaviour
     [Header("UI components")]
     [SerializeField] public TextMeshProUGUI descriptionUI;
 
+    [Header("Tutorial")]
+    [SerializeField] private ShopTutorialController shopTutorial;
+
     void Start()
     {
         trainDataRef = ServiceLocator.Get<TrainData>();
@@ -59,9 +62,9 @@ public class LocomotivesUpgradesButtonController : MonoBehaviour
 
         maxHPButton.ButtonManager = this;
         attackSpeedButton.ButtonManager = this;
-        //Line 67
         damageMultiplierButton.ButtonManager = this;
         defenseButton.ButtonManager = this;
+        //Line 67
 
         if (currentLevelUpgrades)
         {
@@ -146,6 +149,11 @@ public class LocomotivesUpgradesButtonController : MonoBehaviour
         EventBus.Publish(new OnActivateUiEvent(true));
         EventBus.Publish(new OnActivateNonPausableUI(true));
         GameManager.Instance.ChangeGameState(GameState.Gameplay);
+
+        if (shopTutorial != null)
+        {
+            shopTutorial.StartTutorial();
+        }
     }
     public void DeactivateUpgradesUi()
     {
