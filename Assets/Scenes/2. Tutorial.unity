@@ -401,7 +401,7 @@ Camera:
     height: 1
   near clip plane: 0.01
   far clip plane: 1000
-  field of view: 70
+  field of view: 60.000004
   orthographic: 0
   orthographic size: 5
   m_Depth: -1
@@ -427,8 +427,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 105456221}
   serializedVersion: 2
-  m_LocalRotation: {x: 0.5811235, y: 0, z: 0, w: 0.8138154}
-  m_LocalPosition: {x: -18, y: 27.4, z: -9.99}
+  m_LocalRotation: {x: -0.2122156, y: -0.18399742, z: 0.040745944, w: -0.9588792}
+  m_LocalPosition: {x: 833.19086, y: 442.68777, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -1759,9 +1759,17 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2245284840719975842, guid: e484c541ac317574ebd76a8a48530ced, type: 3}
     - target: {fileID: 3317089699196185857, guid: f78251fa6aad18c4d9d03242f4f066d6, type: 3}
+      propertyPath: passengers.Array.size
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 3317089699196185857, guid: f78251fa6aad18c4d9d03242f4f066d6, type: 3}
       propertyPath: desertToDesert.endTile
       value: 
       objectReference: {fileID: 2245284840719975842, guid: 64fbe761076fc4640859186e588c50d6, type: 3}
+    - target: {fileID: 3317089699196185857, guid: f78251fa6aad18c4d9d03242f4f066d6, type: 3}
+      propertyPath: 'passengers.Array.data[0]'
+      value: 
+      objectReference: {fileID: 1566428808}
     - target: {fileID: 3317089699196185857, guid: f78251fa6aad18c4d9d03242f4f066d6, type: 3}
       propertyPath: gameplayCinemachineCamera
       value: 
@@ -1780,7 +1788,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3317089699196185857, guid: f78251fa6aad18c4d9d03242f4f066d6, type: 3}
       propertyPath: extraTransformsToMove.Array.size
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3317089699196185857, guid: f78251fa6aad18c4d9d03242f4f066d6, type: 3}
       propertyPath: 'extraTransformsToMove.Array.data[0]'

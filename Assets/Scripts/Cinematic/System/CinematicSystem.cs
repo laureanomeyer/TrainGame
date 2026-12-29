@@ -69,6 +69,10 @@ public class CinematicSystem : MonoBehaviour
     [Tooltip("Si el tile de fin no llega en este tiempo, la cinemática termina igual.")]
     [SerializeField] private float levelEndTimeout = 20f;
 
+    [Tooltip("Objetos parados arriba del tren (ej. el personaje). Se pegan al vagón que tienen debajo durante la cinemática.")]
+    [SerializeField] private Transform[] passengers;
+    [SerializeField] private LayerMask trainSurfaceMask = ~0;
+
     [Tooltip("Segundos que la cámara acompaña al tren antes de empezar a ir al encuadre custom.")]
     [SerializeField] private float customFramingDelay = 0.6f;
     [Tooltip("Velocidad del tren durante la cinemática. Menor a 1 = entra más lento a la cueva.")]
@@ -225,6 +229,21 @@ public class CinematicSystem : MonoBehaviour
     {
         gameplayCinemachineCamera.Follow = null;
         gameplayCinemachineCamera.LookAt = null;
+
+        if (gameplayCinemachineCamera.TryGetComponent(out CinemachineBasicMultiChannelPerlin noise))
+        {
+            noise.AmplitudeGain = 0f;
+            noise.enabled = false;
+        }
+
+        if (gameplayCinemachineCamera.TryGetComponent(out CameraShakes shakes))
+            shakes.enabled = false;
+
+        if (Camera.main != null && Camera.main.TryGetComponent(out CinemachineBrain brain))
+        {
+            brain.UpdateMethod = CinemachineBrain.UpdateMethods.LateUpdate;
+            brain.BlendUpdateMethod = CinemachineBrain.BrainUpdateMethods.LateUpdate;
+        }
     }
 
     private void StartThresholdRetreatIfVisible(RunManager run)
@@ -321,6 +340,8 @@ public class CinematicSystem : MonoBehaviour
 
         List<Transform> trainRoots = CollectTrainRoots(locomotive);
 
+        AttachPassengers(locomotive);
+
         Vector3 camStart = camT.position;
         Quaternion camStartRot = camT.rotation;
         Vector3 trainOffset = Vector3.zero;
@@ -341,6 +362,8 @@ public class CinematicSystem : MonoBehaviour
             trainOffset += step;
             foreach (Transform part in trainRoots)
                 if (part != null) MoveBy(part, step);
+
+            SyncWagonChain();
 
             if (config.useCustomFraming)
             {
@@ -390,15 +413,6 @@ public class CinematicSystem : MonoBehaviour
     private List<Transform> CollectTrainRoots(Transform locomotive)
     {
         var candidates = new List<Transform> { locomotive };
-        RunManager run = RunManager.Instance;
-
-        if (run != null)
-        {
-            foreach (IWagon wagon in run.ActiveWagons)
-                if (wagon is Component c && c != null) candidates.Add(c.transform);
-
-            if (run.TrainTail != null) candidates.Add(run.TrainTail);
-        }
 
         if (extraTransformsToMove != null)
             candidates.AddRange(extraTransformsToMove);
@@ -422,6 +436,60 @@ public class CinematicSystem : MonoBehaviour
         }
 
         t.position += delta;
+    }
+
+    private static void SyncWagonChain()
+    {
+        RunManager run = RunManager.Instance;
+        if (run == null) return;
+
+        foreach (IWagon wagon in run.ActiveWagons)
+            if (wagon is WagonBrain brain && brain != null && brain.WagonMovement != null)
+                brain.WagonMovement.Move();
+    }
+
+    private void AttachPassengers(Transform locomotive)
+    {
+        if (passengers == null) return;
+
+        foreach (Transform passenger in passengers)
+        {
+            if (passenger == null) continue;
+
+            if (passenger.TryGetComponent(out PlayerBrain playerBrain))
+                playerBrain.enabled = false;
+
+            foreach (Animator animator in passenger.GetComponentsInChildren<Animator>())
+                animator.applyRootMotion = false;
+
+            if (passenger.TryGetComponent(out Rigidbody rb))
+            {
+                rb.linearVelocity = Vector3.zero;
+                rb.angularVelocity = Vector3.zero;
+                rb.interpolation = RigidbodyInterpolation.None;
+                rb.isKinematic = true;
+                rb.detectCollisions = false;
+            }
+
+            Transform carrier = FindCarrier(passenger, locomotive);
+
+            if (!passenger.TryGetComponent(out PassengerPin pin))
+                pin = passenger.gameObject.AddComponent<PassengerPin>();
+
+            pin.Pin(carrier);
+        }
+    }
+
+    private Transform FindCarrier(Transform passenger, Transform locomotive)
+    {
+        if (Physics.Raycast(passenger.position + Vector3.up, Vector3.down, out RaycastHit hit, 6f,
+                trainSurfaceMask, QueryTriggerInteraction.Ignore))
+        {
+            WagonBrain wagon = hit.collider.GetComponentInParent<WagonBrain>();
+            if (wagon != null) return wagon.transform;
+        }
+
+        return locomotive;
     }
 
     private static float PanToCenter(Vector3 camPos, Quaternion camRot, Vector3 point, Vector3 fwd)

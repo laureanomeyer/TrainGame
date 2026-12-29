@@ -11,6 +11,8 @@ public class MapManager : MonoBehaviour
     [SerializeField] private GameObject desertTilePrefab;
     [SerializeField] private GameObject grassTilePrefab;
     [SerializeField] private GameObject caveTilePrefab;
+    [Tooltip("Tiles que se generan detrás del tren al empezar la run, para que no se vea el vacío.")]
+    [SerializeField, Range(0, 2)] private int tilesBehindAtStart = 2;
     private GameObject currentTile;
 
     [Header("Level end")]
@@ -81,10 +83,16 @@ public class MapManager : MonoBehaviour
             ? GetTilePrefab(endConfig.continueWith)
             : null;
 
-        for (int i = 0; i < RunManager.Instance.ActiveWagons.Count + 3; i++)
+
+        for (int i = 0; i < RunManager.Instance.ActiveWagons.Count + 3 + tilesBehindAtStart; i++)
         {
             GenerateMap();
         }
+
+        tilesMap[0].transform.position = new Vector3(
+            fixedEndLoc.x - tilesMap[0].Offset * tilesBehindAtStart,
+            tilesMap[0].transform.position.y,
+            fixedEndLoc.z);
 
         for (int i = 1; i < tilesMap.Count; i++)
         {
@@ -94,7 +102,7 @@ public class MapManager : MonoBehaviour
                 {
                     changingTale.SetUpWithMesh(tilesMap[i - 1].Tail);
                 }
-                tilesMap[i].transform.position = tilesMap[i - 1].Tail.position;
+                tilesMap[i].SnapToHead();
             }
         }
 
@@ -135,24 +143,23 @@ public class MapManager : MonoBehaviour
         tilesMap.RemoveAt(0);
         MapTile last = tilesMap[tilesMap.Count - 1];
 
+        head = tilesMap[0];
+        head.SetTail();
+
         if (endTileSpawned && continueTilePrefab != null)
         {
-
-            Destroy(old.gameObject);
             tilesMap.Add(CreateChainedTile(continueTilePrefab, last, true));
+            Destroy(old.gameObject);
         }
         else
         {
             old.SetUp(last.Tail);
-            old.transform.position = last.Tail.position;
+            old.SnapToHead();
             tilesMap.Add(old);
 
             if (endTileSpawned)
                 old.gameObject.SetActive(false);
         }
-
-        head = tilesMap[0];
-        head.SetTail();
     }
 
     void GenerateMap()
@@ -188,7 +195,7 @@ public class MapManager : MonoBehaviour
         if (randomizeMesh && tile is TileChange change)
             change.SetUpWithMesh(last.Tail);
 
-        obj.transform.position = last.Tail.position + tile.OffsetVect;
+        tile.SnapToHead();
         return tile;
     }
 
@@ -223,11 +230,11 @@ public class MapManager : MonoBehaviour
     private float EstimateEntranceDistanceIfSpawnedNow()
     {
         MapTile prefabTile = endTilePrefab.GetComponent<MapTile>();
-        float prefabOffset = prefabTile != null && prefabTile.Tail != null
-            ? Vector3.Distance(prefabTile.transform.position, prefabTile.Tail.position)
-            : 0f;
+        Vector3 followOffset = prefabTile != null && prefabTile.Tail != null
+            ? TileRotation * prefabTile.ComputeLocalFollowOffset()
+            : Vector3.zero;
 
-        Vector3 tilePos = tilesMap[tilesMap.Count - 1].Tail.position + new Vector3(prefabOffset, 0f, 0f);
+        Vector3 tilePos = tilesMap[tilesMap.Count - 1].Tail.position + followOffset;
         Vector3 entrancePos = tilePos + TileRotation * endTilePrefab.LocalEntranceOffset;
 
         return Mathf.Max(0f, entrancePos.x - LocomotiveX);
