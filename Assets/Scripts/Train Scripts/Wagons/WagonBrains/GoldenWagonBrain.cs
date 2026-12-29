@@ -31,10 +31,14 @@ public class GoldenWagonBrain : WagonBrain
         var dataRef = ServiceLocator.Get<TrainData>();
         dataRef.SetGoldBox(goldBox);
         WagonType = WagonType.Gold;
-        closedRotation = backDoor.localEulerAngles.x;
-        openRotation = closedRotation - 110f;
-        fixedY = backDoor.localEulerAngles.y;
-        fixedZ = backDoor.localEulerAngles.z;
+
+        if(backDoor != null)
+        {
+            closedRotation = backDoor.localEulerAngles.x;
+            openRotation = closedRotation - 110f;
+            fixedY = backDoor.localEulerAngles.y;
+            fixedZ = backDoor.localEulerAngles.z;
+        }
     }
     public override void Start()
     {
@@ -69,12 +73,16 @@ public class GoldenWagonBrain : WagonBrain
         {
             Debug.Log("Todavia no");
         }
-        HandleBackDoor();
+
+        if (backDoor != null)
+        {
+            HandleBackDoor();
+        }
+
         ChangeBrokenState();
 
         hpController.Repair(repairAmount, Time.deltaTime);
         sequenceController.StopGroup(ParticleGroups.DoorSparks);
-
 
         if (hpWorldUI != null)
         {
@@ -84,7 +92,12 @@ public class GoldenWagonBrain : WagonBrain
     public override void TakeDamage(float damageAmount)
     {
         base.TakeDamage(damageAmount);
-        HandleBackDoor();
+
+        if (backDoor != null)
+        {
+            HandleBackDoor();
+        }
+
         if (hpController.CurrentHp <= 0 && hpController != null)
         {
             sequenceController.PlayGroup(ParticleGroups.DoorSparks);
